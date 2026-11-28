@@ -16,6 +16,24 @@
 
 导出 prefab 的 Cell MonoBehaviour 只有脚本引用，`Scripts/Assembly-CSharp/Gameplay/Cell.cs` 是 dummy class，未保留 Cell 的序列化字段。原包中的组件字段可以从原始序列化字节恢复，见下节：本版 Cell 的 `LockedMaterial` 对应原始 material 114、`UnlockedMaterial` 对应 material 115。二者的 shader 与参数分别对应导出 `LockedCell_0`、`UnlockedCell_0`；这个对应由原始引用及属性交叉验证，而非外观猜测。最终屏幕像素仍取决于运行时 shader、光照和动画。
 
+## RV、Coin、Plus 的状态补充（Hexa 6.2.20）
+
+这里的 0、1、2 是 `RvHex` 内部的额外格提示类型，不是关卡 `CellState`；关卡的 RV 状态仍是 `CellState=1`。以下依据本地 ARM64 二进制静态分析，未在设备上验证实时配置和画面。
+
+| 内部类型 | 原版节点 | 选择及点击行为 | 当前 TEngineSample 表现 |
+|---:|---|---|---|
+| 0 | `RV` | 选择奖励视频提示；普通点击分派到 `UnlockUsingRV`。 | `CellState.RV` 时开启。 |
+| 1 | `Coin` | 选择金币提示；普通点击分派到 `UnlockUsingCoins`。原版还有金币成本字段与购买路径。 | 强制关闭；支付模式和定价尚未恢复。 |
+| 2 | `Plus` | `CellState()` 中 `CanShowPlusIcon` 为真时优先返回 2；点击时该条件为真则进入 `OpenExtraSlotView`。 | prefab 默认关闭；显示组件不控制或重置此节点。 |
+
+证据：metadata 的 `Gameplay.RvHex` 实例字段 `RV`、`Coin`、`Plus` 偏移分别为 `0x28`、`0x30`、`0x38`。`CheckForCellState`（`0x21c1708`）从 `ExtraSlotConfig.GetCellState` 获取类型，类型变化时更新文字，并分别对三个字段对应 GameObject 执行 `SetActive(type == 0/1/2)`（`0x21c17d4–0x21c185c`）。因此在这段更新路径执行后，三者互斥；如果返回类型与缓存相同，函数提前返回，不能据此推断它会修复外部造成的显隐异常。
+
+一般配置路径的 `ExtraSlotConfig.CellState`（`0x2195ec4`）先检查 `CanShowPlusIcon`；否则综合 `IsCoinEnabled`、`IsRVAvailable`、`HasLowBalance`、`OpenPopupOnLowBalance` 及一个配置标志返回 0 或 1。`GetCellState` 另有混合分配与保存状态分支，所以不能把一般路径写成适用于每个格子的完整真值表。`CanShowPlusIcon`（`0x2195f8c`）的字段级条件和普通选择路径已进一步恢复，见 [额外格选择与解锁](EXTRA_SLOT_STATES.md)；线上运行配置和设备实测仍未知。
+
+`RvHex.Unlock`（`0x21c1864`）先重新检查 `CanShowPlusIcon`，为真进入 `OpenExtraSlotView`；否则类型为 1 走金币，其余走 RV。这一点击判断与显示类型是两次读取：配置变化时不能仅从静态图标推断点击分支。`Plus` 表示额外格视图入口这一点由调用路径支持，但视图包含金币和奖励视频按钮，见 [额外格选择与解锁](EXTRA_SLOT_STATES.md)。
+
+当前项目的 [HexaCellLockVisual](../../../UnityProject/Assets/GameScripts/HotFix/GameLogic/Sort/Rules/Hexa/Presentation/HexaCellLockVisual.cs) 只以关卡 `RV` 状态开关 `RV`，始终关闭 `Coin`，不处理 `Plus`，是有意保留的简化实现，不等同原版配置分流。回收时同样没有重置 `Plus`；如果以后新增代码开启它，应同时处理初始化及回收重置。原版资源节点默认状态、脚本控制与实际画面需分别判断。
+
 ## 原包组件引用的恢复
 
 输入为 `.unity_resource_work/Hexa_Sort/com.gamebrain.hexasort/assets/bin/Data/`，UnityPy 把 split 文件组装为 `sharedassets0.assets`。Cell 根 GameObject pathID 10761 的组件依次为 Transform 19884、MonoBehaviour 52835、Animator 21544；Cell MonoBehaviour 原始 468 字节 SHA256 `6b6c38957811d985860318a2687ee6f3a7ff39bbb9ff30ea2876fedcea3add20`，其脚本引用 (fileID=1,pathID=2482)。组件对象头 0x20 后按字段声明和 Unity 小端 PPtr 格式（int32 fileID + int64 pathID）排列；下表的字段名依据 metadata 的类型和声明顺序匹配，并用已知 Animator、GameObject 和 Renderer 前后锚点验证。这里的原始 pathID 与导出 GUID 是两套标识。
@@ -35,7 +53,7 @@
 
 1. `Cell.Init` `0x21a3a28` 复制 `CellData`、写运行字段与索引，创建 Blocks；`0x21a3d08–0x21a3d84` 用 State 调工厂 `0x21a3fc4`，只有工厂返回空时调用 `SetState`。故不能断言所有状态初始化均执行 `SetState`。
 2. `Cell.SetState` `0x21a4cf8`：进入 Open 分支 `0x21a4e00`，并在 `0x21a4fc4–0x21a4fe8` 对 `CellMeshRenderer` (+0xb8) 设置 enabled=true 和 `UnlockedMaterial` (+0xa8)。随后 `0x21a4fec–0x21a4ffc` 将 `LockState` (+0x90) 设 inactive；Open 在 `0x21a51c0–0x21a51d4` 再设置同一 `UnlockedMaterial`。因此**当此分支执行时**普通 Open 的运行时材质是字段 `UnlockedMaterial`，对应原始 115、导出 `UnlockedCell_0`。
-3. `SetState` 的 RV=1 分支在 `0x21a50b8–0x21a5110` 使用 `RVHex` (+0x58)，满足对象检查时调用 `RvHex.Init` `0x21c1628`，然后 `0x21a51cc–0x21a51d4` 给同一 Renderer 设置 `LockedMaterial` (+0xa0)。共同路径先关 `LockState`；RV 子 UI 的最终显隐需继续跟踪 `RvHex`，不能仅凭 prefab 默认状态断言。RV 可由配置选择金币或奖励视频，见 [关卡分类](LEVEL_GAMEPLAY_CLASSIFICATION.md)。
+3. `SetState` 的 RV=1 分支在 `0x21a50b8–0x21a5110` 使用 `RVHex` (+0x58)，满足对象检查时调用 `RvHex.Init` `0x21c1628`，然后 `0x21a51cc–0x21a51d4` 给同一 Renderer 设置 `LockedMaterial` (+0xa0)。共同路径先关 `LockState`；RV 子 UI 由 `RvHex` 按内部类型切换 RV、Coin、Plus；详见上文状态补充。
 4. 工厂对 Cost=2 构造 `CostCellState`（`0x21a42b8–0x21a42e8`），故其初始化不能直接套用上面的 RV 材质分支。`OnCellMerge` `0x211e4c8` 用合并块数减少 Cost，减至零时先调用 `CostHex.PlayUnlockAnimation` `0x211e664`、注销监听，再请求 `ChangeState(Open)`；这不是临时锁倒计时。`CostCellState.Init` `0x211dcb4` 在 `0x211dd68–0x211dd80` 调接口 slot 13 `SetCellMeshState(true,false,false,true)`；`0x21a9084–0x21a9108` 据第四参数选 `LockedMaterial`，再据第一参数启用 Renderer。该函数随后实例化配置的 HexPrefab 并保存 CostHex（`0x211dd84–0x211de78`）。CostHex 具体层级显隐及过渡动画帧仍需核验。
 5. 显式 `StateReAssign(state, ...)` `0x21a52e8` 写 State、清理旧状态对象并调用工厂；有新对象则初始化它，无对象才调用 `SetState`，最后刷新 CellNumber。无参 `0x21a9590` 先从 CellData 同步 Cost、RequiredType、State、ParamOne、AdditionalParam，再进入 `ReinitializeACellState`；重载 `0x21a95d8` 同步后进入 `0x21a553c`。`ChangeCellDataToNextState` `0x21a9630` 和 `ChangeCellDataToOpenState` `0x21a9780` 只改数据，不能单独视作显示刷新。具体机关可先改数据再重赋态，例如 [SoilBomb](SPECIAL_CELL_GENERATORS.md) 的清除路径。
 

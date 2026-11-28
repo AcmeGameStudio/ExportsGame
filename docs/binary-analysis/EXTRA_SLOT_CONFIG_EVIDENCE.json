@@ -1,0 +1,336 @@
+{
+  "scope": "Hexa Sort 6.2.20; bundled v_ExtraSlotJson and unmodified-name playerprefs backups; backups may derive from experiments or modified saves, not independent users",
+  "asset": ".unity_resource_work/Hexa_Sort/com.gamebrain.hexasort/assets/bin/Data/sharedassets0.assets.split152",
+  "asset_sha256": "982700ddf26ed47ad82e64f2a515a85117f2625f2cbab4a2118adb1532a9f202",
+  "default_json_byte_offset_in_split": 665748,
+  "default_config": {
+    "MinLevel": 0,
+    "MaxLevel": 0,
+    "IsEnabled": true,
+    "UserTag": "NoTag",
+    "ExperimentName": "NoExperiment",
+    "IsFeatureEnabled": true,
+    "SplitRVAndCoin": true,
+    "IsHybirdSetupConditional": false,
+    "EnablePlusIcon": false,
+    "PersistExtraSlotsState": false,
+    "PrioritizeRV": false,
+    "IsRvButtonOnLeft": false,
+    "CustomHybirdSetup": [
+      {
+        "RvSlotCount": 0,
+        "CoinSlotCount": 1
+      },
+      {
+        "RvSlotCount": 1,
+        "CoinSlotCount": 1
+      },
+      {
+        "RvSlotCount": 1,
+        "CoinSlotCount": 2
+      },
+      {
+        "RvSlotCount": 2,
+        "CoinSlotCount": 2
+      }
+    ],
+    "CoinData": {
+      "IsEnabled": true,
+      "CoinCostList": [
+        20
+      ],
+      "OpenDirectShopOnLowBalance": true,
+      "OpenPopUpOnLowBalance": false,
+      "CanShowRVOnLowBalance": true,
+      "ApplyPermanentOnceConverted": false,
+      "LevelDeltaForConversion": 1
+    },
+    "RVData": {
+      "IsEnabled": true,
+      "IsRVCapped": false,
+      "RVLimit": 3,
+      "CooldownTimeInMinutes": 60
+    }
+  },
+  "matching_playerprefs_count": 29,
+  "matching_playerprefs": [
+    ".runtime/hexasort/save_backups/20260902_142430/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20260902_142507/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20260902_142640/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20260910_111738/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20260910_111820/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20260910_111949/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20260910_112030/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20260910_143141/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20260910_143144/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261121_074716/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261121_074811/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261123_095514/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261123_095607/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261123_100034/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261123_100307/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261123_100501/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261123_100721/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261123_100830/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261123_100838/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261123_101215/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261123_101439/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261123_101719/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261123_102441/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261123_102746/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261123_102955/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261123_114816/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261126_172955/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261127_121457/playerprefs.xml",
+    ".runtime/hexasort/save_backups/20261127_205723/playerprefs.xml"
+  ],
+  "other_playerprefs_configs": [],
+  "embedded_candidate_configs": [
+    {
+      "split_offset": 659728,
+      "config": {
+        "MinLevel": 0,
+        "MaxLevel": 0,
+        "IsEnabled": true,
+        "UserTag": "NoTag",
+        "ExperimentName": "NoExperiment",
+        "IsFeatureEnabled": true,
+        "SplitRVAndCoin": false,
+        "EnablePlusIcon": false,
+        "PersistExtraSlotsState": false,
+        "PrioritizeRV": false,
+        "CoinData": {
+          "IsEnabled": false,
+          "CoinCostList": [
+            20
+          ],
+          "OpenDirectShopOnLowBalance": false,
+          "OpenPopUpOnLowBalance": false,
+          "CanShowRVOnLowBalance": false,
+          "ApplyPermanentOnceConverted": false,
+          "LevelDeltaForConversion": 1
+        },
+        "RVData": {
+          "IsEnabled": true,
+          "IsRVCapped": false,
+          "RVLimit": 3,
+          "CooldownTimeInMinutes": 60
+        }
+      }
+    },
+    {
+      "split_offset": 660244,
+      "config": {
+        "MinLevel": 0,
+        "MaxLevel": 0,
+        "IsEnabled": true,
+        "UserTag": "NoTag",
+        "ExperimentName": "NoExperiment",
+        "IsFeatureEnabled": true,
+        "SplitRVAndCoin": false,
+        "EnablePlusIcon": false,
+        "PersistExtraSlotsState": false,
+        "PrioritizeRV": true,
+        "CoinData": {
+          "IsEnabled": true,
+          "CoinCostList": [
+            20
+          ],
+          "OpenDirectShopOnLowBalance": true,
+          "OpenPopUpOnLowBalance": false,
+          "CanShowRVOnLowBalance": true,
+          "ApplyPermanentOnceConverted": false,
+          "LevelDeltaForConversion": 1
+        },
+        "RVData": {
+          "IsEnabled": true,
+          "IsRVCapped": true,
+          "RVLimit": 3,
+          "CooldownTimeInMinutes": 60
+        }
+      }
+    },
+    {
+      "split_offset": 660756,
+      "config": {
+        "MinLevel": 0,
+        "MaxLevel": 0,
+        "IsEnabled": true,
+        "UserTag": "NoTag",
+        "ExperimentName": "NoExperiment",
+        "IsFeatureEnabled": true,
+        "SplitRVAndCoin": true,
+        "EnablePlusIcon": false,
+        "PersistExtraSlotsState": false,
+        "PrioritizeRV": false,
+        "IsRvButtonOnLeft": false,
+        "CustomHybirdSetup": [
+          {
+            "RvSlotCount": 1,
+            "CoinSlotCount": 0
+          },
+          {
+            "RvSlotCount": 1,
+            "CoinSlotCount": 1
+          },
+          {
+            "RvSlotCount": 1,
+            "CoinSlotCount": 2
+          },
+          {
+            "RvSlotCount": 2,
+            "CoinSlotCount": 2
+          }
+        ],
+        "CoinData": {
+          "IsEnabled": true,
+          "CoinCostList": [
+            15
+          ],
+          "OpenDirectShopOnLowBalance": true,
+          "OpenPopUpOnLowBalance": false,
+          "CanShowRVOnLowBalance": true,
+          "ApplyPermanentOnceConverted": false,
+          "LevelDeltaForConversion": 1
+        },
+        "RVData": {
+          "IsEnabled": true,
+          "IsRVCapped": false,
+          "RVLimit": 3,
+          "CooldownTimeInMinutes": 60
+        }
+      }
+    },
+    {
+      "split_offset": 661460,
+      "config": {
+        "MinLevel": 0,
+        "MaxLevel": 0,
+        "IsEnabled": true,
+        "UserTag": "NoTag",
+        "ExperimentName": "NoExperiment",
+        "IsFeatureEnabled": true,
+        "SplitRVAndCoin": false,
+        "EnablePlusIcon": false,
+        "PersistExtraSlotsState": false,
+        "PrioritizeRV": false,
+        "CoinData": {
+          "IsEnabled": true,
+          "CoinCostList": [
+            10,
+            15,
+            20,
+            25
+          ],
+          "OpenDirectShopOnLowBalance": true,
+          "OpenPopUpOnLowBalance": false,
+          "CanShowRVOnLowBalance": false,
+          "ApplyPermanentOnceConverted": false,
+          "LevelDeltaForConversion": 1
+        },
+        "RVData": {
+          "IsEnabled": false,
+          "IsRVCapped": false,
+          "RVLimit": 3,
+          "CooldownTimeInMinutes": 60
+        }
+      }
+    },
+    {
+      "split_offset": 661984,
+      "config": {
+        "MinLevel": 0,
+        "MaxLevel": 0,
+        "IsEnabled": true,
+        "UserTag": "NoTag",
+        "ExperimentName": "NoExperiment",
+        "IsFeatureEnabled": true,
+        "SplitRVAndCoin": false,
+        "EnablePlusIcon": true,
+        "PersistExtraSlotsState": false,
+        "PrioritizeRV": false,
+        "CoinData": {
+          "IsEnabled": true,
+          "CoinCostList": [
+            20
+          ],
+          "OpenDirectShopOnLowBalance": false,
+          "OpenPopUpOnLowBalance": false,
+          "CanShowRVOnLowBalance": false,
+          "ApplyPermanentOnceConverted": false,
+          "LevelDeltaForConversion": 1
+        },
+        "RVData": {
+          "IsEnabled": true,
+          "IsRVCapped": true,
+          "RVLimit": 3,
+          "CooldownTimeInMinutes": 60
+        }
+      }
+    },
+    {
+      "split_offset": 662500,
+      "config": {
+        "MinLevel": 0,
+        "MaxLevel": 0,
+        "IsEnabled": true,
+        "UserTag": "NoTag",
+        "ExperimentName": "NoExperiment",
+        "IsFeatureEnabled": true,
+        "SplitRVAndCoin": false,
+        "EnablePlusIcon": false,
+        "PersistExtraSlotsState": false,
+        "PrioritizeRV": false,
+        "CoinData": {
+          "IsEnabled": true,
+          "CoinCostList": [
+            20
+          ],
+          "OpenDirectShopOnLowBalance": true,
+          "OpenPopUpOnLowBalance": false,
+          "CanShowRVOnLowBalance": true,
+          "ApplyPermanentOnceConverted": true,
+          "LevelDeltaForConversion": 1
+        },
+        "RVData": {
+          "IsEnabled": true,
+          "IsRVCapped": false,
+          "RVLimit": 3,
+          "CooldownTimeInMinutes": 60
+        }
+      }
+    },
+    {
+      "split_offset": 663012,
+      "config": {
+        "MinLevel": 0,
+        "MaxLevel": 0,
+        "IsEnabled": true,
+        "UserTag": "NoTag",
+        "ExperimentName": "NoExperiment",
+        "IsFeatureEnabled": true,
+        "SplitRVAndCoin": false,
+        "EnablePlusIcon": false,
+        "PersistExtraSlotsState": false,
+        "PrioritizeRV": false,
+        "CoinData": {
+          "IsEnabled": true,
+          "CoinCostList": [
+            20
+          ],
+          "OpenDirectShopOnLowBalance": false,
+          "OpenPopUpOnLowBalance": true,
+          "CanShowRVOnLowBalance": false,
+          "ApplyPermanentOnceConverted": true,
+          "LevelDeltaForConversion": 1
+        },
+        "RVData": {
+          "IsEnabled": true,
+          "IsRVCapped": true,
+          "RVLimit": 3,
+          "CooldownTimeInMinutes": 60
+        }
+      }
+    }
+  ]
+}
