@@ -1,0 +1,95 @@
+{
+  "source_scene": "Assets/_Scenes/GameScene.unity",
+  "original_color_space": "Linear",
+  "host_color_space": "Linear",
+  "light_rotation": [
+    0.53680396,
+    -0.17976166,
+    0.11524922,
+    0.8162383
+  ],
+  "light_intensity": 1,
+  "shadow_strength": 0.437,
+  "shadow_bias": 0.05,
+  "shadow_normal_bias": 0.4,
+  "shadow_type": "Soft",
+  "ambient_mode": "Trilight",
+  "ambient_sky": [
+    0.42352942,
+    0.41568628,
+    0.39215687
+  ],
+  "current_baseline_commit": "31efb9b3",
+  "hypotheses": [
+    {
+      "claim": "Gamma material arithmetic was previously evaluated in Linear",
+      "evidence": "Both ProjectSettings m_ActiveColorSpace values; source CellShader smoothstep interpolates Gamma color values",
+      "status": "contradicted by raw PlayerSettings; Gamma experiment discarded"
+    },
+    {
+      "claim": "Main-light elevation and shadow strength differ from original",
+      "evidence": "GameScene quaternion and m_Strength .437 vs target .75",
+      "status": "confirmed serialized difference"
+    }
+  ],
+  "color_space_raw_evidence": "globalgamemanagers PlayerSettings.m_ActiveColorSpace=1; GraphicsSettings.m_LightsUseLinearIntensity=true; read_typetree(check_read=False) due 4-byte tail mismatch in UnityPy 1.25.4",
+  "discarded_export_setting": "Exported ProjectSettings m_ActiveColorSpace=0 is reconstructed and contradicted by original serialized data",
+  "shader_property_evidence": {
+    "_BaseColor": {
+      "m_Type": 0,
+      "m_Flags": 256
+    },
+    "_ShadedColor": {
+      "m_Type": 0,
+      "m_Flags": 0
+    },
+    "meaning": "raw type 0 Color; exported stub Vector declaration is not authoritative"
+  },
+  "reflection_evidence": {
+    "game_scene_raw": "level1 RenderSettings.m_GeneratedSkyboxReflection and m_CustomReflection are null; LightmapSettings.m_LightProbes=null and m_Lightmaps=[]",
+    "skybox_material": "sharedassets0.assets:7; native Simple sun parameters equal current built-in material",
+    "status": "three independent color swatches match reference exactly without the editor-only generated reflection",
+    "green_test": {
+      "reference": [
+        62,
+        227,
+        75
+      ],
+      "editor_generated_reflection": [
+        64,
+        228,
+        80
+      ],
+      "reflection_disabled": [
+        62,
+        227,
+        75
+      ],
+      "other_variables": "same material/light/scene/camera; only reflectionIntensity changed"
+    },
+    "red_test": {
+      "reference": [
+        255,
+        35,
+        48
+      ],
+      "reflection_disabled": [
+        255,
+        35,
+        48
+      ]
+    },
+    "blue_test": {
+      "reference": [
+        35,
+        106,
+        255
+      ],
+      "reflection_disabled": [
+        35,
+        106,
+        255
+      ]
+    }
+  }
+}

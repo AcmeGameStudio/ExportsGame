@@ -60,6 +60,7 @@ def decode(record):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all-variants', action='store_true', help='Write every recovered GLSL variant; default retains representative passes and all hashes.')
+    parser.add_argument("--manifest",type=Path,help="Optional integration manifest; defaults to the source-material selection stored in this repository.")
     args = parser.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     retained = set()
@@ -80,10 +81,30 @@ def main():
                 inventory.extend(found)
         cache.write_text(json.dumps(sorted(inventory, key=lambda x: x['name']), indent=2) + '\n')
     exported_names = set()
-    manifest = json.loads((ROOT.parent / 'docs/hexa-presentation-source/manifest.json').read_text())
     source = ROOT / 'extracted_game_models/ExportedProject/Assets'
-    for path in manifest['shaders']:
-        exported_names.add(re.search(r'Shader "([^"]+)"', (source / path).read_text())[1])
+    if args.manifest:
+        manifest=json.loads(args.manifest.read_text())
+    else:
+        manifest={'assets':[{'source':p} for p in json.loads((OUT/'source-material-selection.json').read_text())]}
+    # Retain each material's real local-keyword variant, not only a generic forward pass.
+    shader_by_guid = {re.search(r"^guid: (\w+)",p.read_text(),re.M)[1]:p.with_suffix('') for p in source.rglob('*.shader.meta')}
+    materials = {}
+    for asset in manifest['assets']:
+        if not asset['source'].endswith('.mat'):
+            continue
+        material = (source / asset['source']).read_text()
+        guid = re.search(r'm_Shader:.*guid: ([0-9a-f]+)', material)[1]
+        shader_meta = shader_by_guid.get(guid)
+        if shader_meta is None:
+            continue
+        name = re.search(r'Shader "([^"]+)"',shader_meta.read_text())[1]
+        block = re.search(r'm_ValidKeywords:(.*?)(?=\n  \w)',material,re.S)[1]
+        keywords = re.findall(r'- (\S+)',block)
+        exported_names.add(name)
+        materials.setdefault(name,[]).append(dict(material=asset['source'],keywords=keywords))
+    # The game references this sky material, but stores no generated reflection texture.
+    exported_names.add('Skybox/Procedural')
+    materials['Skybox/Procedural']=[dict(material='sharedassets0.assets:7 (Default-Skybox)',keywords=['_SUNDISK_SIMPLE'])]
     records = []
     for item in inventory:
         if item['name'] not in exported_names:
@@ -91,7 +112,7 @@ def main():
         env = UnityPy.load(str(DATA / item['file']))
         obj = next(o for o in env.objects if o.path_id == item['path_id'])
         shader = obj.read()
-        record = dict(item, raw_sha256=hashlib.sha256(obj.get_raw_data()).hexdigest(), platforms=shader.platforms, variants=[])
+        record = dict(item, material_variants=materials.get(item['name'],[]), raw_sha256=hashlib.sha256(obj.get_raw_data()).hexdigest(), platforms=shader.platforms, variants=[])
         for platform_index, platform in enumerate(shader.platforms):
             if platform != 9:
                 continue
@@ -113,7 +134,12 @@ def main():
                         continue
                     keywords, program = result
                     filename = re.sub(r'[^A-Za-z0-9_-]', '_', item['name']) + f'-{index}.glsl'
-                    keep = args.all_variants or not keywords or keywords == ['EVALUATE_SH_VERTEX'] or (item['name'] == 'FlatKit/Stylized Surface' and index == 354)
+                    # The source keywords may include mutually-exclusive pipeline branches;
+                    # retain compiled programs that include all local material keywords.
+                    material_match = any(set(m['keywords']).issubset(keywords) and
+                        len(set(keywords)-set(m['keywords'])-{'EVALUATE_SH_VERTEX','_MAIN_LIGHT_SHADOWS','_MAIN_LIGHT_SHADOWS_CASCADE','_SHADOWS_SOFT'}) == 0
+                        for m in record['material_variants'] if m['keywords'])
+                    keep = item['name'] == 'Skybox/Procedural' or material_match or args.all_variants or not keywords or keywords == ['EVALUATE_SH_VERTEX'] or (item['name'] == 'FlatKit/Stylized Surface' and index == 354)
                     if keep:
                         (OUT / filename).write_bytes(program)
                         retained.add(filename)

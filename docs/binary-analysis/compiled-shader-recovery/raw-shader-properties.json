@@ -1,0 +1,3017 @@
+[
+  {
+    "shader": "Custom/CellShader",
+    "properties": [
+      {
+        "name": "_BaseColor",
+        "type": 0,
+        "flags": 256
+      },
+      {
+        "name": "_ShadedColor",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_SelfShadingSize",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_ShadowEdgeSize",
+        "type": 3,
+        "flags": 0
+      }
+    ],
+    "forward_state": {
+      "name": "ForwardLit",
+      "tags": {
+        "LIGHTMODE": "UniversalForward",
+        "RenderType": "Opaque"
+      },
+      "_SrcBlend": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlend": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlendAlpha": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_ZWrite": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_Cull": {
+        "property": "<noninit>",
+        "default": 2.0
+      },
+      "_AlphaToMask": {
+        "property": "<noninit>",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "FlatKit/Stylized Surface",
+    "properties": [
+      {
+        "name": "_BaseColor",
+        "type": 0,
+        "flags": 256
+      },
+      {
+        "name": "_CelPrimaryMode",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_ColorDim",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_ColorDimSteps",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_ColorDimCurve",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_SelfShadingSize",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_ShadowEdgeSize",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_Flatness",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_CelNumSteps",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_CelStepTexture",
+        "type": 4,
+        "flags": 0
+      },
+      {
+        "name": "_CelCurveTexture",
+        "type": 4,
+        "flags": 0
+      },
+      {
+        "name": "_CelExtraEnabled",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_ColorDimExtra",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_SelfShadingSizeExtra",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_ShadowEdgeSizeExtra",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_FlatnessExtra",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_SpecularEnabled",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_FlatSpecularColor",
+        "type": 0,
+        "flags": 16
+      },
+      {
+        "name": "_FlatSpecularSize",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_FlatSpecularEdgeSmoothness",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_RimEnabled",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_FlatRimColor",
+        "type": 0,
+        "flags": 16
+      },
+      {
+        "name": "_FlatRimLightAlign",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_FlatRimSize",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_FlatRimEdgeSmoothness",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_GradientEnabled",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_ColorGradient",
+        "type": 0,
+        "flags": 16
+      },
+      {
+        "name": "_GradientSpace",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_GradientCenterX",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_GradientCenterY",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_GradientSize",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_GradientAngle",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_OutlineEnabled",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_OutlineWidth",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_OutlineColor",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_OutlineScale",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_VertexExtrusionSmoothNormals",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_OutlineDepthOffset",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_OutlineSpace",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_CameraDistanceImpact",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_VertexColorsEnabled",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_LightContribution",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_LightFalloffSize",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_OverrideLightmapDir",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_LightmapDirectionPitch",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_LightmapDirectionYaw",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_LightmapDirection",
+        "type": 1,
+        "flags": 1
+      },
+      {
+        "name": "_UnityShadowMode",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_UnityShadowPower",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_UnityShadowColor",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_UnityShadowSharpness",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_UnityShadowOcclusion",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_BaseMap",
+        "type": 4,
+        "flags": 128
+      },
+      {
+        "name": "_BaseMapPremultiply",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_TextureBlendingMode",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_TextureImpact",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_DetailMap",
+        "type": 4,
+        "flags": 0
+      },
+      {
+        "name": "_DetailMapColor",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_DetailMapBlendingMode",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_DetailMapImpact",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_BumpMap",
+        "type": 4,
+        "flags": 0
+      },
+      {
+        "name": "_EmissionMap",
+        "type": 4,
+        "flags": 0
+      },
+      {
+        "name": "_EmissionColor",
+        "type": 0,
+        "flags": 16
+      },
+      {
+        "name": "_Cutoff",
+        "type": 3,
+        "flags": 1
+      },
+      {
+        "name": "_Surface",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_Blend",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_AlphaClip",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_SrcBlend",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_DstBlend",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_ZWrite",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_Cull",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_QueueOffset",
+        "type": 2,
+        "flags": 1
+      }
+    ],
+    "forward_state": {
+      "name": "ForwardLit",
+      "tags": {
+        "IGNOREPROJECTOR": "true",
+        "LIGHTMODE": "UniversalForwardOnly",
+        "RenderPipeline": "UniversalPipeline",
+        "RenderType": "Opaque"
+      },
+      "_SrcBlend": {
+        "property": "_SrcBlend",
+        "default": 0.0
+      },
+      "_DstBlend": {
+        "property": "_DstBlend",
+        "default": 0.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "_SrcBlend",
+        "default": 0.0
+      },
+      "_DstBlendAlpha": {
+        "property": "_DstBlend",
+        "default": 0.0
+      },
+      "_ZWrite": {
+        "property": "_ZWrite",
+        "default": 0.0
+      },
+      "_Cull": {
+        "property": "_Cull",
+        "default": 0.0
+      },
+      "_AlphaToMask": {
+        "property": "<noninit>",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "MatCap/Vertex/Plain",
+    "properties": [
+      {
+        "name": "_Color",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_MatCap",
+        "type": 4,
+        "flags": 0
+      }
+    ],
+    "forward_state": {
+      "name": "",
+      "tags": {
+        "RenderType": "Opaque"
+      },
+      "_SrcBlend": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlend": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlendAlpha": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_ZWrite": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_Cull": {
+        "property": "<noninit>",
+        "default": 2.0
+      },
+      "_AlphaToMask": {
+        "property": "<noninit>",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "MatCap/Vertex/Plain Additive",
+    "properties": [
+      {
+        "name": "_Color",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_MatCap",
+        "type": 4,
+        "flags": 0
+      }
+    ],
+    "forward_state": {
+      "name": "",
+      "tags": {
+        "IGNOREPROJECTOR": "true",
+        "QUEUE": "Transparent",
+        "RenderType": "Transparent"
+      },
+      "_SrcBlend": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlend": {
+        "property": "<noninit>",
+        "default": 6.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlendAlpha": {
+        "property": "<noninit>",
+        "default": 6.0
+      },
+      "_ZWrite": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_Cull": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_AlphaToMask": {
+        "property": "<noninit>",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "MatCap/Vertex/Textured Multiply",
+    "properties": [
+      {
+        "name": "_MainTex",
+        "type": 4,
+        "flags": 0
+      },
+      {
+        "name": "_MatCap",
+        "type": 4,
+        "flags": 0
+      }
+    ],
+    "forward_state": {
+      "name": "",
+      "tags": {
+        "RenderType": "Opaque"
+      },
+      "_SrcBlend": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlend": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlendAlpha": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_ZWrite": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_Cull": {
+        "property": "<noninit>",
+        "default": 2.0
+      },
+      "_AlphaToMask": {
+        "property": "<noninit>",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "Shader Graphs/CM_Glow",
+    "properties": [
+      {
+        "name": "_Texture2D",
+        "type": 4,
+        "flags": 4
+      },
+      {
+        "name": "_OffsetY",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_rotation",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Brightness",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_QueueOffset",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_QueueControl",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_XRMotionVectorsPass",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "unity_Lightmaps",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_LightmapsInd",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_ShadowMasks",
+        "type": 4,
+        "flags": 5
+      }
+    ],
+    "forward_state": {
+      "name": "Universal Forward",
+      "tags": {
+        "DisableBatching": "False",
+        "LIGHTMODE": "UniversalForward",
+        "QUEUE": "Transparent",
+        "RenderPipeline": "UniversalPipeline",
+        "RenderType": "Transparent",
+        "ShaderGraphShader": "true",
+        "ShaderGraphTargetId": "UniversalLitSubTarget",
+        "UniversalMaterialType": "Lit"
+      },
+      "_SrcBlend": {
+        "property": "<noninit>",
+        "default": 5.0
+      },
+      "_DstBlend": {
+        "property": "<noninit>",
+        "default": 10.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlendAlpha": {
+        "property": "<noninit>",
+        "default": 10.0
+      },
+      "_ZWrite": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_Cull": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_AlphaToMask": {
+        "property": "<noninit>",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "Shader Graphs/Candymask",
+    "properties": [
+      {
+        "name": "_TIleCount",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_Emission",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_SampleTexture2D_97763961ab1e444eaf19fa9c2c67494e_Texture_1_Texture2D",
+        "type": 4,
+        "flags": 68
+      },
+      {
+        "name": "_WorkflowMode",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_CastShadows",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_ReceiveShadows",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_Surface",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_Blend",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_AlphaClip",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_BlendModePreserveSpecular",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_SrcBlend",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_DstBlend",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_SrcBlendAlpha",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_DstBlendAlpha",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_ZWrite",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_ZWriteControl",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_ZTest",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_Cull",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_AlphaToMask",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_QueueOffset",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_QueueControl",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_XRMotionVectorsPass",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "unity_Lightmaps",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_LightmapsInd",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_ShadowMasks",
+        "type": 4,
+        "flags": 5
+      }
+    ],
+    "forward_state": {
+      "name": "Universal Forward",
+      "tags": {
+        "DisableBatching": "False",
+        "LIGHTMODE": "UniversalForward",
+        "QUEUE": "AlphaTest",
+        "RenderPipeline": "UniversalPipeline",
+        "RenderType": "Opaque",
+        "ShaderGraphShader": "true",
+        "ShaderGraphTargetId": "UniversalLitSubTarget",
+        "UniversalMaterialType": "Lit"
+      },
+      "_SrcBlend": {
+        "property": "_SrcBlend",
+        "default": 0.0
+      },
+      "_DstBlend": {
+        "property": "_DstBlend",
+        "default": 0.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "_SrcBlendAlpha",
+        "default": 0.0
+      },
+      "_DstBlendAlpha": {
+        "property": "_DstBlendAlpha",
+        "default": 0.0
+      },
+      "_ZWrite": {
+        "property": "_ZWrite",
+        "default": 0.0
+      },
+      "_Cull": {
+        "property": "_Cull",
+        "default": 0.0
+      },
+      "_AlphaToMask": {
+        "property": "_AlphaToMask",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "Shader Graphs/HG_LightBar_Shader",
+    "properties": [
+      {
+        "name": "_Light_1",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_Light_2",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_Light_3",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_Light_4",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_Light_5",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_Dark_Green",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_LIght_Green_hai",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_QueueOffset",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_QueueControl",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_XRMotionVectorsPass",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "unity_Lightmaps",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_LightmapsInd",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_ShadowMasks",
+        "type": 4,
+        "flags": 5
+      }
+    ],
+    "forward_state": {
+      "name": "Universal Forward",
+      "tags": {
+        "DisableBatching": "False",
+        "LIGHTMODE": "UniversalForward",
+        "QUEUE": "Transparent",
+        "RenderPipeline": "UniversalPipeline",
+        "RenderType": "Transparent",
+        "ShaderGraphShader": "true",
+        "ShaderGraphTargetId": "UniversalLitSubTarget",
+        "UniversalMaterialType": "Lit"
+      },
+      "_SrcBlend": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlend": {
+        "property": "<noninit>",
+        "default": 10.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlendAlpha": {
+        "property": "<noninit>",
+        "default": 10.0
+      },
+      "_ZWrite": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_Cull": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_AlphaToMask": {
+        "property": "<noninit>",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "Shader Graphs/Honey",
+    "properties": [
+      {
+        "name": "_Texture",
+        "type": 4,
+        "flags": 4
+      },
+      {
+        "name": "_Matcap",
+        "type": 4,
+        "flags": 4
+      },
+      {
+        "name": "_Emission_Intensity",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Deep_Colour",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_Shallow_Colour",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_Translucency",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Fersnal",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Softness1",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Softness2",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Smoothness",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Spec",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_QueueOffset",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_QueueControl",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_XRMotionVectorsPass",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "unity_Lightmaps",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_LightmapsInd",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_ShadowMasks",
+        "type": 4,
+        "flags": 5
+      }
+    ],
+    "forward_state": {
+      "name": "Universal Forward",
+      "tags": {
+        "DisableBatching": "False",
+        "LIGHTMODE": "UniversalForward",
+        "QUEUE": "Transparent",
+        "RenderPipeline": "UniversalPipeline",
+        "RenderType": "Transparent",
+        "ShaderGraphShader": "true",
+        "ShaderGraphTargetId": "UniversalLitSubTarget",
+        "UniversalMaterialType": "Lit"
+      },
+      "_SrcBlend": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlend": {
+        "property": "<noninit>",
+        "default": 10.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlendAlpha": {
+        "property": "<noninit>",
+        "default": 10.0
+      },
+      "_ZWrite": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_Cull": {
+        "property": "<noninit>",
+        "default": 2.0
+      },
+      "_AlphaToMask": {
+        "property": "<noninit>",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "Shader Graphs/Jelly_glow",
+    "properties": [
+      {
+        "name": "_Mask_Move",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Rotation",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Primary_MatCap",
+        "type": 4,
+        "flags": 4
+      },
+      {
+        "name": "_Mask",
+        "type": 4,
+        "flags": 4
+      },
+      {
+        "name": "_Mask_Intensity",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Texture_Map",
+        "type": 4,
+        "flags": 4
+      },
+      {
+        "name": "_EmissionIntensity",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_QueueOffset",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_QueueControl",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_XRMotionVectorsPass",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "unity_Lightmaps",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_LightmapsInd",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_ShadowMasks",
+        "type": 4,
+        "flags": 5
+      }
+    ],
+    "forward_state": {
+      "name": "Universal Forward",
+      "tags": {
+        "DisableBatching": "False",
+        "LIGHTMODE": "UniversalForward",
+        "QUEUE": "Geometry",
+        "RenderPipeline": "UniversalPipeline",
+        "RenderType": "Opaque",
+        "ShaderGraphShader": "true",
+        "ShaderGraphTargetId": "UniversalLitSubTarget",
+        "UniversalMaterialType": "Lit"
+      },
+      "_SrcBlend": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlend": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlendAlpha": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_ZWrite": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_Cull": {
+        "property": "<noninit>",
+        "default": 2.0
+      },
+      "_AlphaToMask": {
+        "property": "<noninit>",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "Shader Graphs/NutShader",
+    "properties": [
+      {
+        "name": "_Color",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_MatCap",
+        "type": 4,
+        "flags": 4
+      },
+      {
+        "name": "_MatCapIntensity",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Emission",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_EmissionIntensity",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_EmissionColor",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_CollectionEffectIntensity",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_QueueOffset",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_QueueControl",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_XRMotionVectorsPass",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "unity_Lightmaps",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_LightmapsInd",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_ShadowMasks",
+        "type": 4,
+        "flags": 5
+      }
+    ],
+    "forward_state": {
+      "name": "Universal Forward",
+      "tags": {
+        "DisableBatching": "False",
+        "LIGHTMODE": "UniversalForward",
+        "QUEUE": "Geometry",
+        "RenderPipeline": "UniversalPipeline",
+        "RenderType": "Opaque",
+        "ShaderGraphShader": "true",
+        "ShaderGraphTargetId": "UniversalLitSubTarget",
+        "UniversalMaterialType": "Lit"
+      },
+      "_SrcBlend": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlend": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlendAlpha": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_ZWrite": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_Cull": {
+        "property": "<noninit>",
+        "default": 2.0
+      },
+      "_AlphaToMask": {
+        "property": "<noninit>",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "Shader Graphs/PopCorn_UVRotation 1",
+    "properties": [
+      {
+        "name": "_Float",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Rotation",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Color",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_QueueOffset",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_QueueControl",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_XRMotionVectorsPass",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "unity_Lightmaps",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_LightmapsInd",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_ShadowMasks",
+        "type": 4,
+        "flags": 5
+      }
+    ],
+    "forward_state": {
+      "name": "Universal Forward",
+      "tags": {
+        "DisableBatching": "False",
+        "LIGHTMODE": "UniversalForward",
+        "QUEUE": "Transparent",
+        "RenderPipeline": "UniversalPipeline",
+        "RenderType": "Transparent",
+        "ShaderGraphShader": "true",
+        "ShaderGraphTargetId": "UniversalLitSubTarget",
+        "UniversalMaterialType": "Lit"
+      },
+      "_SrcBlend": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlend": {
+        "property": "<noninit>",
+        "default": 10.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlendAlpha": {
+        "property": "<noninit>",
+        "default": 10.0
+      },
+      "_ZWrite": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_Cull": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_AlphaToMask": {
+        "property": "<noninit>",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "Shader Graphs/SafeLight",
+    "properties": [
+      {
+        "name": "_Mask",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_BlueMask",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_TextureMap",
+        "type": 4,
+        "flags": 4
+      },
+      {
+        "name": "_Primary_Colour",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_Secondary_Colour",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_Emission_Intensity",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Rotation",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_WorkflowMode",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_CastShadows",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_ReceiveShadows",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_Surface",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_Blend",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_AlphaClip",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_BlendModePreserveSpecular",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_SrcBlend",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_DstBlend",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_SrcBlendAlpha",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_DstBlendAlpha",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_ZWrite",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_ZWriteControl",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_ZTest",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_Cull",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_AlphaToMask",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_QueueOffset",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_QueueControl",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_XRMotionVectorsPass",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "unity_Lightmaps",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_LightmapsInd",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_ShadowMasks",
+        "type": 4,
+        "flags": 5
+      }
+    ],
+    "forward_state": {
+      "name": "Universal Forward",
+      "tags": {
+        "DisableBatching": "False",
+        "LIGHTMODE": "UniversalForward",
+        "QUEUE": "Transparent",
+        "RenderPipeline": "UniversalPipeline",
+        "RenderType": "Transparent",
+        "ShaderGraphShader": "true",
+        "ShaderGraphTargetId": "UniversalLitSubTarget",
+        "UniversalMaterialType": "Lit"
+      },
+      "_SrcBlend": {
+        "property": "_SrcBlend",
+        "default": 0.0
+      },
+      "_DstBlend": {
+        "property": "_DstBlend",
+        "default": 0.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "_SrcBlendAlpha",
+        "default": 0.0
+      },
+      "_DstBlendAlpha": {
+        "property": "_DstBlendAlpha",
+        "default": 0.0
+      },
+      "_ZWrite": {
+        "property": "_ZWrite",
+        "default": 0.0
+      },
+      "_Cull": {
+        "property": "_Cull",
+        "default": 0.0
+      },
+      "_AlphaToMask": {
+        "property": "_AlphaToMask",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "Shader Graphs/Soil",
+    "properties": [
+      {
+        "name": "_GridAxis",
+        "type": 1,
+        "flags": 512
+      },
+      {
+        "name": "_Texture2D",
+        "type": 4,
+        "flags": 4
+      },
+      {
+        "name": "_Texture_Rotation",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Color_Intensity",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Emission",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_UV_Tiling",
+        "type": 1,
+        "flags": 512
+      },
+      {
+        "name": "_Color",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_AO",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_QueueOffset",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_QueueControl",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_XRMotionVectorsPass",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "unity_Lightmaps",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_LightmapsInd",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_ShadowMasks",
+        "type": 4,
+        "flags": 5
+      }
+    ],
+    "forward_state": {
+      "name": "Universal Forward",
+      "tags": {
+        "DisableBatching": "False",
+        "LIGHTMODE": "UniversalForward",
+        "QUEUE": "Geometry",
+        "RenderPipeline": "UniversalPipeline",
+        "RenderType": "Opaque",
+        "ShaderGraphShader": "true",
+        "ShaderGraphTargetId": "UniversalLitSubTarget",
+        "UniversalMaterialType": "Lit"
+      },
+      "_SrcBlend": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlend": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlendAlpha": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_ZWrite": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_Cull": {
+        "property": "<noninit>",
+        "default": 2.0
+      },
+      "_AlphaToMask": {
+        "property": "<noninit>",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "Shader Graphs/UVRotation",
+    "properties": [
+      {
+        "name": "_RotationToggle",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_RotationSpeed",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_TextureMap",
+        "type": 4,
+        "flags": 4
+      },
+      {
+        "name": "_Emission_Intensity",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_QueueOffset",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_QueueControl",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_XRMotionVectorsPass",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "unity_Lightmaps",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_LightmapsInd",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_ShadowMasks",
+        "type": 4,
+        "flags": 5
+      }
+    ],
+    "forward_state": {
+      "name": "Universal Forward",
+      "tags": {
+        "DisableBatching": "False",
+        "LIGHTMODE": "UniversalForward",
+        "QUEUE": "Geometry",
+        "RenderPipeline": "UniversalPipeline",
+        "RenderType": "Opaque",
+        "ShaderGraphShader": "true",
+        "ShaderGraphTargetId": "UniversalLitSubTarget",
+        "UniversalMaterialType": "Lit"
+      },
+      "_SrcBlend": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlend": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlendAlpha": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_ZWrite": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_Cull": {
+        "property": "<noninit>",
+        "default": 2.0
+      },
+      "_AlphaToMask": {
+        "property": "<noninit>",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "Shader Graphs/WaterShader",
+    "properties": [
+      {
+        "name": "Color_36218622185947c6a5ae36366d8e21d8",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "Color_93e06cd551a5449091bcde90b46765a0",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "Vector1_6f56a0970372485390c6587863c2374e",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "Vector1_6c82dffdd68049bcb019d3a9c64c92a0",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "Vector1_6269b1025b26473ca8bc61634f34b537",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "Texture2D_6d0f902902b04ba687ee00a51db7ba6d",
+        "type": 4,
+        "flags": 4
+      },
+      {
+        "name": "Texture2D_786b67b3efe14204b2f06f9afb9d8cf1",
+        "type": 4,
+        "flags": 4
+      },
+      {
+        "name": "Vector1_687f54e8c371429f86b9eaab0e7dfe3e",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "Vector2_4351ac2be1d74054986ec5378db9d578",
+        "type": 1,
+        "flags": 512
+      },
+      {
+        "name": "_Normal_Rotation",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "Texture2D_28de85506601443d82b6148f21ccc69c",
+        "type": 4,
+        "flags": 4
+      },
+      {
+        "name": "_QueueOffset",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_QueueControl",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_XRMotionVectorsPass",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "unity_Lightmaps",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_LightmapsInd",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_ShadowMasks",
+        "type": 4,
+        "flags": 5
+      }
+    ],
+    "forward_state": {
+      "name": "Universal Forward",
+      "tags": {
+        "DisableBatching": "False",
+        "LIGHTMODE": "UniversalForward",
+        "QUEUE": "Transparent",
+        "RenderPipeline": "UniversalPipeline",
+        "RenderType": "Transparent",
+        "ShaderGraphShader": "true",
+        "ShaderGraphTargetId": "UniversalLitSubTarget",
+        "UniversalMaterialType": "Lit"
+      },
+      "_SrcBlend": {
+        "property": "<noninit>",
+        "default": 5.0
+      },
+      "_DstBlend": {
+        "property": "<noninit>",
+        "default": 10.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlendAlpha": {
+        "property": "<noninit>",
+        "default": 10.0
+      },
+      "_ZWrite": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_Cull": {
+        "property": "<noninit>",
+        "default": 2.0
+      },
+      "_AlphaToMask": {
+        "property": "<noninit>",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "Skybox/Procedural",
+    "properties": [
+      {
+        "name": "_SunDisk",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_SunSize",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_SunSizeConvergence",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_AtmosphereThickness",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_SkyTint",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_GroundColor",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_Exposure",
+        "type": 3,
+        "flags": 0
+      }
+    ],
+    "forward_state": {
+      "name": "",
+      "tags": {
+        "PreviewType": "Skybox",
+        "QUEUE": "Background",
+        "RenderType": "Background"
+      },
+      "_SrcBlend": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlend": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlendAlpha": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_ZWrite": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_Cull": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_AlphaToMask": {
+        "property": "<noninit>",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "Universal Render Pipeline/Autodesk Interactive/AutodeskInteractive-Volx",
+    "properties": [
+      {
+        "name": "_Color",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_Metallic",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Glossiness",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_EmissionColor",
+        "type": 0,
+        "flags": 16
+      },
+      {
+        "name": "_QueueOffset",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_QueueControl",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_XRMotionVectorsPass",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "unity_Lightmaps",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_LightmapsInd",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_ShadowMasks",
+        "type": 4,
+        "flags": 5
+      }
+    ],
+    "forward_state": {
+      "name": "Universal Forward",
+      "tags": {
+        "DisableBatching": "False",
+        "LIGHTMODE": "UniversalForward",
+        "QUEUE": "Geometry",
+        "RenderPipeline": "UniversalPipeline",
+        "RenderType": "Opaque",
+        "ShaderGraphShader": "true",
+        "ShaderGraphTargetId": "UniversalLitSubTarget",
+        "UniversalMaterialType": "Lit"
+      },
+      "_SrcBlend": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlend": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_DstBlendAlpha": {
+        "property": "<noninit>",
+        "default": 0.0
+      },
+      "_ZWrite": {
+        "property": "<noninit>",
+        "default": 1.0
+      },
+      "_Cull": {
+        "property": "<noninit>",
+        "default": 2.0
+      },
+      "_AlphaToMask": {
+        "property": "<noninit>",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "Universal Render Pipeline/Lit",
+    "properties": [
+      {
+        "name": "_WorkflowMode",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_BaseMap",
+        "type": 4,
+        "flags": 128
+      },
+      {
+        "name": "_BaseColor",
+        "type": 0,
+        "flags": 256
+      },
+      {
+        "name": "_Cutoff",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_Smoothness",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_SmoothnessTextureChannel",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Metallic",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_MetallicGlossMap",
+        "type": 4,
+        "flags": 0
+      },
+      {
+        "name": "_SpecColor",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_SpecGlossMap",
+        "type": 4,
+        "flags": 0
+      },
+      {
+        "name": "_SpecularHighlights",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_EnvironmentReflections",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_BumpScale",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_BumpMap",
+        "type": 4,
+        "flags": 0
+      },
+      {
+        "name": "_Parallax",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_ParallaxMap",
+        "type": 4,
+        "flags": 0
+      },
+      {
+        "name": "_OcclusionStrength",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_OcclusionMap",
+        "type": 4,
+        "flags": 0
+      },
+      {
+        "name": "_EmissionColor",
+        "type": 0,
+        "flags": 16
+      },
+      {
+        "name": "_EmissionMap",
+        "type": 4,
+        "flags": 0
+      },
+      {
+        "name": "_DetailMask",
+        "type": 4,
+        "flags": 0
+      },
+      {
+        "name": "_DetailAlbedoMapScale",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_DetailAlbedoMap",
+        "type": 4,
+        "flags": 0
+      },
+      {
+        "name": "_DetailNormalMapScale",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_DetailNormalMap",
+        "type": 4,
+        "flags": 8
+      },
+      {
+        "name": "_ClearCoatMask",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_ClearCoatSmoothness",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_Surface",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Blend",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Cull",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_AlphaClip",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_SrcBlend",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_DstBlend",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_SrcBlendAlpha",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_DstBlendAlpha",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_ZWrite",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_BlendModePreserveSpecular",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_AlphaToMask",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_AddPrecomputedVelocity",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_XRMotionVectorsPass",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_ReceiveShadows",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_QueueOffset",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_MainTex",
+        "type": 4,
+        "flags": 1
+      },
+      {
+        "name": "_Color",
+        "type": 0,
+        "flags": 1
+      },
+      {
+        "name": "_GlossMapScale",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_Glossiness",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_GlossyReflections",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "unity_Lightmaps",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_LightmapsInd",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_ShadowMasks",
+        "type": 4,
+        "flags": 5
+      }
+    ],
+    "forward_state": {
+      "name": "ForwardLit",
+      "tags": {
+        "IGNOREPROJECTOR": "true",
+        "LIGHTMODE": "UniversalForward",
+        "RenderPipeline": "UniversalPipeline",
+        "RenderType": "Opaque",
+        "UniversalMaterialType": "Lit"
+      },
+      "_SrcBlend": {
+        "property": "_SrcBlend",
+        "default": 0.0
+      },
+      "_DstBlend": {
+        "property": "_DstBlend",
+        "default": 0.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "_SrcBlendAlpha",
+        "default": 0.0
+      },
+      "_DstBlendAlpha": {
+        "property": "_DstBlendAlpha",
+        "default": 0.0
+      },
+      "_ZWrite": {
+        "property": "_ZWrite",
+        "default": 0.0
+      },
+      "_Cull": {
+        "property": "_Cull",
+        "default": 0.0
+      },
+      "_AlphaToMask": {
+        "property": "_AlphaToMask",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "Universal Render Pipeline/Particles/Unlit",
+    "properties": [
+      {
+        "name": "_BaseMap",
+        "type": 4,
+        "flags": 128
+      },
+      {
+        "name": "_BaseColor",
+        "type": 0,
+        "flags": 256
+      },
+      {
+        "name": "_Cutoff",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_BumpMap",
+        "type": 4,
+        "flags": 0
+      },
+      {
+        "name": "_EmissionColor",
+        "type": 0,
+        "flags": 16
+      },
+      {
+        "name": "_EmissionMap",
+        "type": 4,
+        "flags": 0
+      },
+      {
+        "name": "_SoftParticlesNearFadeDistance",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_SoftParticlesFarFadeDistance",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_CameraNearFadeDistance",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_CameraFarFadeDistance",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_DistortionBlend",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_DistortionStrength",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Surface",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Blend",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Cull",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_AlphaClip",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_BlendOp",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_SrcBlend",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_DstBlend",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_SrcBlendAlpha",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_DstBlendAlpha",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_ZWrite",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_AlphaToMask",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_ColorMode",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_BaseColorAddSubDiff",
+        "type": 1,
+        "flags": 1
+      },
+      {
+        "name": "_FlipbookBlending",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_SoftParticlesEnabled",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_CameraFadingEnabled",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_DistortionEnabled",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_SoftParticleFadeParams",
+        "type": 1,
+        "flags": 1
+      },
+      {
+        "name": "_CameraFadeParams",
+        "type": 1,
+        "flags": 1
+      },
+      {
+        "name": "_DistortionStrengthScaled",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_QueueOffset",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_FlipbookMode",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_Mode",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_Color",
+        "type": 0,
+        "flags": 1
+      }
+    ],
+    "forward_state": {
+      "name": "ForwardLit",
+      "tags": {
+        "IGNOREPROJECTOR": "true",
+        "PerformanceChecks": "False",
+        "PreviewType": "Plane",
+        "RenderPipeline": "UniversalPipeline",
+        "RenderType": "Opaque"
+      },
+      "_SrcBlend": {
+        "property": "_SrcBlend",
+        "default": 0.0
+      },
+      "_DstBlend": {
+        "property": "_DstBlend",
+        "default": 0.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "_SrcBlendAlpha",
+        "default": 0.0
+      },
+      "_DstBlendAlpha": {
+        "property": "_DstBlendAlpha",
+        "default": 0.0
+      },
+      "_ZWrite": {
+        "property": "_ZWrite",
+        "default": 0.0
+      },
+      "_Cull": {
+        "property": "_Cull",
+        "default": 0.0
+      },
+      "_AlphaToMask": {
+        "property": "_AlphaToMask",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "Universal Render Pipeline/Simple Lit",
+    "properties": [
+      {
+        "name": "_BaseMap",
+        "type": 4,
+        "flags": 128
+      },
+      {
+        "name": "_BaseColor",
+        "type": 0,
+        "flags": 256
+      },
+      {
+        "name": "_Cutoff",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_Smoothness",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_SpecColor",
+        "type": 0,
+        "flags": 0
+      },
+      {
+        "name": "_SpecGlossMap",
+        "type": 4,
+        "flags": 0
+      },
+      {
+        "name": "_SmoothnessSource",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_SpecularHighlights",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_BumpScale",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_BumpMap",
+        "type": 4,
+        "flags": 4
+      },
+      {
+        "name": "_EmissionColor",
+        "type": 0,
+        "flags": 16
+      },
+      {
+        "name": "_EmissionMap",
+        "type": 4,
+        "flags": 4
+      },
+      {
+        "name": "_Surface",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Blend",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Cull",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_AlphaClip",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_SrcBlend",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_DstBlend",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_SrcBlendAlpha",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_DstBlendAlpha",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_ZWrite",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_BlendModePreserveSpecular",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_AlphaToMask",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_AddPrecomputedVelocity",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_XRMotionVectorsPass",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_ReceiveShadows",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_QueueOffset",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_MainTex",
+        "type": 4,
+        "flags": 1
+      },
+      {
+        "name": "_Color",
+        "type": 0,
+        "flags": 1
+      },
+      {
+        "name": "_Shininess",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_GlossinessSource",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_SpecSource",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "unity_Lightmaps",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_LightmapsInd",
+        "type": 4,
+        "flags": 5
+      },
+      {
+        "name": "unity_ShadowMasks",
+        "type": 4,
+        "flags": 5
+      }
+    ],
+    "forward_state": {
+      "name": "ForwardLit",
+      "tags": {
+        "IGNOREPROJECTOR": "true",
+        "LIGHTMODE": "UniversalForward",
+        "RenderPipeline": "UniversalPipeline",
+        "RenderType": "Opaque",
+        "UniversalMaterialType": "SimpleLit"
+      },
+      "_SrcBlend": {
+        "property": "_SrcBlend",
+        "default": 0.0
+      },
+      "_DstBlend": {
+        "property": "_DstBlend",
+        "default": 0.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "_SrcBlendAlpha",
+        "default": 0.0
+      },
+      "_DstBlendAlpha": {
+        "property": "_DstBlendAlpha",
+        "default": 0.0
+      },
+      "_ZWrite": {
+        "property": "_ZWrite",
+        "default": 0.0
+      },
+      "_Cull": {
+        "property": "_Cull",
+        "default": 0.0
+      },
+      "_AlphaToMask": {
+        "property": "_AlphaToMask",
+        "default": 0.0
+      }
+    }
+  },
+  {
+    "shader": "Universal Render Pipeline/Unlit",
+    "properties": [
+      {
+        "name": "_BaseMap",
+        "type": 4,
+        "flags": 128
+      },
+      {
+        "name": "_BaseColor",
+        "type": 0,
+        "flags": 256
+      },
+      {
+        "name": "_Cutoff",
+        "type": 3,
+        "flags": 0
+      },
+      {
+        "name": "_Surface",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Blend",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_Cull",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_AlphaClip",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_BlendOp",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_SrcBlend",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_DstBlend",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_SrcBlendAlpha",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_DstBlendAlpha",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_ZWrite",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_AlphaToMask",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_AddPrecomputedVelocity",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_XRMotionVectorsPass",
+        "type": 2,
+        "flags": 1
+      },
+      {
+        "name": "_QueueOffset",
+        "type": 2,
+        "flags": 0
+      },
+      {
+        "name": "_MainTex",
+        "type": 4,
+        "flags": 1
+      },
+      {
+        "name": "_Color",
+        "type": 0,
+        "flags": 1
+      },
+      {
+        "name": "_SampleGI",
+        "type": 2,
+        "flags": 1
+      }
+    ],
+    "forward_state": {
+      "name": "Unlit",
+      "tags": {
+        "IGNOREPROJECTOR": "true",
+        "RenderPipeline": "UniversalPipeline",
+        "RenderType": "Opaque",
+        "UniversalMaterialType": "Unlit"
+      },
+      "_SrcBlend": {
+        "property": "_SrcBlend",
+        "default": 0.0
+      },
+      "_DstBlend": {
+        "property": "_DstBlend",
+        "default": 0.0
+      },
+      "_SrcBlendAlpha": {
+        "property": "_SrcBlendAlpha",
+        "default": 0.0
+      },
+      "_DstBlendAlpha": {
+        "property": "_DstBlendAlpha",
+        "default": 0.0
+      },
+      "_ZWrite": {
+        "property": "_ZWrite",
+        "default": 0.0
+      },
+      "_Cull": {
+        "property": "_Cull",
+        "default": 0.0
+      },
+      "_AlphaToMask": {
+        "property": "_AlphaToMask",
+        "default": 0.0
+      }
+    }
+  }
+]

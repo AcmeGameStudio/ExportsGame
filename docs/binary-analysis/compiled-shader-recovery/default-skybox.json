@@ -1,0 +1,30 @@
+{
+  "source": "sharedassets0.assets.split0",
+  "material_path_id": 7,
+  "shader": "Skybox/Procedural",
+  "shader_path_id": 2628,
+  "keywords": [
+    "_SUNDISK_SIMPLE"
+  ],
+  "floats": {
+    "_AtmosphereThickness": 1.0,
+    "_Exposure": 1.2999999523162842,
+    "_SunDisk": 1.0,
+    "_SunSize": 0.03999999910593033,
+    "_SunSizeConvergence": 5.0
+  },
+  "colors": {
+    "_GroundColor": {
+      "r": 0.36899998784065247,
+      "g": 0.3490000069141388,
+      "b": 0.3409999907016754,
+      "a": 1.0
+    },
+    "_SkyTint": {
+      "r": 0.5,
+      "g": 0.5,
+      "b": 0.5,
+      "a": 1.0
+    }
+  }
+}

@@ -3,6 +3,16 @@
     "name": "Custom/CellShader",
     "file": "sharedassets0.assets.split0",
     "path_id": 2641,
+    "material_variants": [
+      {
+        "material": "Material/LockedCell_0.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/UnlockedCell_0.mat",
+        "keywords": []
+      }
+    ],
     "raw_sha256": "5fe00b336ffa92d9adfe43c71dea93fc480d972d6ec8651095676f45cd5d307c",
     "platforms": [
       9,
@@ -52,6 +62,25 @@
     "name": "FlatKit/Stylized Surface",
     "file": "sharedassets0.assets.split0",
     "path_id": 2653,
+    "material_variants": [
+      {
+        "material": "Material/Cell.mat",
+        "keywords": [
+          "_CELPRIMARYMODE_SINGLE",
+          "_DETAILMAPBLENDINGMODE_MULTIPLY",
+          "_TEXTUREBLENDINGMODE_MULTIPLY"
+        ]
+      },
+      {
+        "material": "Material/LockedCell.mat",
+        "keywords": [
+          "_CELPRIMARYMODE_SINGLE",
+          "_DETAILMAPBLENDINGMODE_MULTIPLY",
+          "_TEXTUREBLENDINGMODE_MULTIPLY",
+          "_UNITYSHADOWMODE_MULTIPLY"
+        ]
+      }
+    ],
     "raw_sha256": "e7cdd62de7543e2c53cd6199559908ce4ff06853b129fe62f6451b6c910bf38b",
     "platforms": [
       9,
@@ -2089,7 +2118,7 @@
           "_UNITYSHADOWMODE_MULTIPLY"
         ],
         "export": "FlatKit_Stylized_Surface-349.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "9cb100e4687cdd4263bd891f0286c6afee217a660f2831ee48b61ffdb1b897a4",
         "bytes": 19289
       },
@@ -5204,7 +5233,7 @@
           "_UNITYSHADOWMODE_MULTIPLY"
         ],
         "export": "FlatKit_Stylized_Surface-514.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "82fc7f0fce9b6c5e79dca6c093ff2a7f5d1072c9741e6ad7b49adcc3841d9027",
         "bytes": 37237
       },
@@ -5283,7 +5312,7 @@
           "_TEXTUREBLENDINGMODE_MULTIPLY"
         ],
         "export": "FlatKit_Stylized_Surface-519.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "fd133bea407efa2301d1df8a5d753b3575a4842482e3b85d5a06ffc5a1ccb5bb",
         "bytes": 19048
       },
@@ -5467,7 +5496,7 @@
           "_UNITYSHADOWMODE_MULTIPLY"
         ],
         "export": "FlatKit_Stylized_Surface-529.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "eec1eb813756c519fa1420651fe1137c42a691246ef1d66b63b7add1ab98eb3c",
         "bytes": 22489
       },
@@ -5541,7 +5570,7 @@
           "_TEXTUREBLENDINGMODE_MULTIPLY"
         ],
         "export": "FlatKit_Stylized_Surface-534.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "fd133bea407efa2301d1df8a5d753b3575a4842482e3b85d5a06ffc5a1ccb5bb",
         "bytes": 19048
       },
@@ -8588,7 +8617,7 @@
           "_UNITYSHADOWMODE_MULTIPLY"
         ],
         "export": "FlatKit_Stylized_Surface-694.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "1289d4070ce5963a96d4f0e5f2b141bdb7d3ce93eb93788c1d12806be780bfae",
         "bytes": 35761
       },
@@ -8667,7 +8696,7 @@
           "_TEXTUREBLENDINGMODE_MULTIPLY"
         ],
         "export": "FlatKit_Stylized_Surface-699.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "f4043af91da11cc2b8283e18089278a2df2dd386fb2add746484666eb1382b38",
         "bytes": 19496
       },
@@ -8851,7 +8880,7 @@
           "_UNITYSHADOWMODE_MULTIPLY"
         ],
         "export": "FlatKit_Stylized_Surface-709.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "d8c73b41400dae8c4cfec4892f297ca9fa6ee7c2978da3657094f1762821ca74",
         "bytes": 20954
       },
@@ -8925,7 +8954,7 @@
           "_TEXTUREBLENDINGMODE_MULTIPLY"
         ],
         "export": "FlatKit_Stylized_Surface-714.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "f4043af91da11cc2b8283e18089278a2df2dd386fb2add746484666eb1382b38",
         "bytes": 19496
       },
@@ -9147,6 +9176,48 @@
     "name": "MatCap/Vertex/Plain",
     "file": "4a6aba8ad13e9704687a790b59eaf008",
     "path_id": 1,
+    "material_variants": [
+      {
+        "material": "Material/Bolt_Mat.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/BulbGlass_Mat 1.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/Pearl_Aqua_Mat.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/Pearl_Black_Mat.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/Pearl_Blue_Mat.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/Pearl_Green_Mat.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/Pearl_Purple_Mat.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/Pearl_Red_Mat.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/Pearl_White_Mat.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/Pearl_Yellow_Mat.mat",
+        "keywords": []
+      }
+    ],
     "raw_sha256": "ea1ceefd7543e917b17ffebc2661c8b588763546c3d3b0fe50f518cf7507afbb",
     "platforms": [
       9,
@@ -9167,6 +9238,16 @@
     "name": "MatCap/Vertex/Plain Additive",
     "file": "sharedassets0.assets.split0",
     "path_id": 2645,
+    "material_variants": [
+      {
+        "material": "Material/CupboardGlass.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/PC_machine_glass.mat",
+        "keywords": []
+      }
+    ],
     "raw_sha256": "f214c255395d8ee17d307fdba3ac0c301e558a54de899e705d38b905628c2d8f",
     "platforms": [
       9,
@@ -9187,6 +9268,16 @@
     "name": "MatCap/Vertex/Textured Multiply",
     "file": "sharedassets0.assets.split0",
     "path_id": 2657,
+    "material_variants": [
+      {
+        "material": "Material/Curtain-01.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/Gem.mat",
+        "keywords": []
+      }
+    ],
     "raw_sha256": "52104aeed9da7d59fe7780bfcbedc669d4069b9d33e8909349d14e64356871f0",
     "platforms": [
       9,
@@ -9207,6 +9298,12 @@
     "name": "Shader Graphs/CM_Glow",
     "file": "cdf6d625aef34dc49b01bbe374b7f442",
     "path_id": 1,
+    "material_variants": [
+      {
+        "material": "Material/CM_Glow_Mat 1.mat",
+        "keywords": []
+      }
+    ],
     "raw_sha256": "456ca47805481a87b53a6563b56affe059a22abb1a9307a6ab5c98753d0f39bc",
     "platforms": [
       9,
@@ -9441,6 +9538,14 @@
     "name": "Shader Graphs/Candymask",
     "file": "bbeb306cba1a5dc43b4c575787252a85",
     "path_id": 1,
+    "material_variants": [
+      {
+        "material": "Material/CandyMask.mat",
+        "keywords": [
+          "_ALPHATEST_ON"
+        ]
+      }
+    ],
     "raw_sha256": "73d97c5521949b35453c4ada1b7d02e2009ce2c13dbf84bf9e65b4fc111b5c4e",
     "platforms": [
       9,
@@ -9525,7 +9630,7 @@
           "_ALPHATEST_ON"
         ],
         "export": "Shader_Graphs_Candymask-38.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "a1b8a6480d5ee6e43d94e61f268188c2c2c9bb5b18410613702a7b8a4967eb20",
         "bytes": 13740
       },
@@ -9627,7 +9732,7 @@
           "_SHADOWS_SOFT"
         ],
         "export": "Shader_Graphs_Candymask-46.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "4aee29933781384583f904a5fa73f8a3e4d117a4ba33015ffc4e3aae22029609",
         "bytes": 31440
       },
@@ -9676,7 +9781,7 @@
           "_MAIN_LIGHT_SHADOWS_CASCADE"
         ],
         "export": "Shader_Graphs_Candymask-50.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "fefbaa88047d84bf4b79074c7d870dc52e1c1bfd615d418c6e66374c8bb59c30",
         "bytes": 16841
       },
@@ -9779,7 +9884,7 @@
           "_SHADOWS_SOFT"
         ],
         "export": "Shader_Graphs_Candymask-58.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "64fe537fa16e11b265b6bba014f7f4f173a4bbcfcd505ab45af71528b00f6b05",
         "bytes": 30182
       },
@@ -9828,7 +9933,7 @@
           "_MAIN_LIGHT_SHADOWS"
         ],
         "export": "Shader_Graphs_Candymask-62.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "cf4d3349f7563f9eb0e20c050bada5a0d654803b948838711d394f09a41cdbce",
         "bytes": 15341
       },
@@ -9857,7 +9962,7 @@
           "_ALPHATEST_ON"
         ],
         "export": "Shader_Graphs_Candymask-67.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "266abf6b7cd3d2466afb11828e018803968c1f685d3a9ea9c073c32b1cd9d6a9",
         "bytes": 6208
       },
@@ -9875,7 +9980,7 @@
           "_ALPHATEST_ON"
         ],
         "export": "Shader_Graphs_Candymask-71.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "21081610efc07fee06918fb810c50efe55286de6ee19483aa195280f306c0995",
         "bytes": 9372
       },
@@ -9893,7 +9998,7 @@
           "_ALPHATEST_ON"
         ],
         "export": "Shader_Graphs_Candymask-75.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "44055253b627a58f54bdea4990a0ff65c815cf66c61f2de9b28d5f09db7dc472",
         "bytes": 4990
       },
@@ -9911,7 +10016,7 @@
           "_ALPHATEST_ON"
         ],
         "export": "Shader_Graphs_Candymask-77.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "e327f03768e6cc852260d92c58f69a9f5107eb9632eec4bbd238aedd1ea6582b",
         "bytes": 6110
       },
@@ -9929,7 +10034,7 @@
           "_ALPHATEST_ON"
         ],
         "export": "Shader_Graphs_Candymask-81.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "1b89fbe4f2155155dd018eaae11abe7ef7fb91d450afba3571e70c9b677bc5ed",
         "bytes": 7245
       },
@@ -9947,7 +10052,7 @@
           "_ALPHATEST_ON"
         ],
         "export": "Shader_Graphs_Candymask-85.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "a280ddbaeda3c1e1ebb67ee312af6e966e7c0fd64eec9fcc670c157d489fcfc0",
         "bytes": 5375
       }
@@ -9957,6 +10062,12 @@
     "name": "Shader Graphs/HG_LightBar_Shader",
     "file": "f9b2c3e6b49e19049a49a3f262b87fce",
     "path_id": 1,
+    "material_variants": [
+      {
+        "material": "Material/HG_LightBar.mat",
+        "keywords": []
+      }
+    ],
     "raw_sha256": "e24e3e4cde5954481a45643041b13e2509675271b2072c7e9625d4dcb4ea11b1",
     "platforms": [
       9,
@@ -10199,6 +10310,20 @@
     "name": "Shader Graphs/Honey",
     "file": "482812d3a2ffe5f4f8394698107be24f",
     "path_id": 1,
+    "material_variants": [
+      {
+        "material": "Material/Honey Shader 1.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/Honey Shader 2.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/Honey Shader.mat",
+        "keywords": []
+      }
+    ],
     "raw_sha256": "46d060dce1b9854ebf18d2d90f90281da598745b6b9bed070de37739ae242dd9",
     "platforms": [
       9,
@@ -10433,6 +10558,12 @@
     "name": "Shader Graphs/Jelly_glow",
     "file": "4375d94f9cc0ce645bfcd7a9f551bfc5",
     "path_id": 1,
+    "material_variants": [
+      {
+        "material": "Material/Pack_Mat.mat",
+        "keywords": []
+      }
+    ],
     "raw_sha256": "0b098cb5d1b13c1de1e34dd41d1ebdcbf52c842f3384f61090dcb7fdb963f43e",
     "platforms": [
       9,
@@ -10929,6 +11060,20 @@
     "name": "Shader Graphs/NutShader",
     "file": "e500bd210db64426ba6047e4e61544ab",
     "path_id": 1,
+    "material_variants": [
+      {
+        "material": "Material/Blue_Nut_Mat.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/Green_Nut_Mat.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/Red_Nut_Mat.mat",
+        "keywords": []
+      }
+    ],
     "raw_sha256": "1083632a1c3cf0f4c9bc1ea125be660d77a5b2117541c58383b1f18cd5fcd1f2",
     "platforms": [
       9,
@@ -11179,6 +11324,12 @@
     "name": "Shader Graphs/PopCorn_UVRotation 1",
     "file": "50474719dbf314d868e42e43e5e4eedd",
     "path_id": 1,
+    "material_variants": [
+      {
+        "material": "Material/Popcorn_TopLight.mat",
+        "keywords": []
+      }
+    ],
     "raw_sha256": "e85b95eaa18ade817034c5ff0b37fcff9e3d4dbb9a5e6647e9e8df23be3f245f",
     "platforms": [
       9,
@@ -11421,6 +11572,14 @@
     "name": "Shader Graphs/SafeLight",
     "file": "4d93e4e98d9957f4b936a1d212361a6e",
     "path_id": 1,
+    "material_variants": [
+      {
+        "material": "Material/SafeLight.mat",
+        "keywords": [
+          "_ALPHATEST_ON"
+        ]
+      }
+    ],
     "raw_sha256": "bbe6ffd618469d54b51ca4eea2938851d32ddd0c7ef51e79f5d484a277a9e504",
     "platforms": [
       9,
@@ -11505,7 +11664,7 @@
           "_ALPHATEST_ON"
         ],
         "export": "Shader_Graphs_SafeLight-38.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "3875062101eb3f4b72259d14a938307700da4239d3c6fe3fb421411e2be52d3e",
         "bytes": 15618
       },
@@ -11607,7 +11766,7 @@
           "_SHADOWS_SOFT"
         ],
         "export": "Shader_Graphs_SafeLight-46.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "e8840c1ad888ca9f73f016827e11061df4733a3d12bc5421f322da26e5a81cff",
         "bytes": 33279
       },
@@ -11656,7 +11815,7 @@
           "_MAIN_LIGHT_SHADOWS_CASCADE"
         ],
         "export": "Shader_Graphs_SafeLight-50.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "51fd461df378910f7dffa3cd0742adda3b88d4af345d2e93e0d3fb9cca938c7e",
         "bytes": 18702
       },
@@ -11759,7 +11918,7 @@
           "_SHADOWS_SOFT"
         ],
         "export": "Shader_Graphs_SafeLight-58.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "903e9cd9621cf8d6cbd06e5927ff4bb6160d1393fc771c100a422a3792a60184",
         "bytes": 31917
       },
@@ -11808,7 +11967,7 @@
           "_MAIN_LIGHT_SHADOWS"
         ],
         "export": "Shader_Graphs_SafeLight-62.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "fefa786e21d3170e70bb3f96a0ed59a5ebb96a0dd8be6933dae2385d3e9a69fc",
         "bytes": 17153
       },
@@ -11837,7 +11996,7 @@
           "_ALPHATEST_ON"
         ],
         "export": "Shader_Graphs_SafeLight-67.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "5f8ca27196497f12a95b451cfa8da5960164861e172672db1c11a29a77b9277b",
         "bytes": 7781
       },
@@ -11855,7 +12014,7 @@
           "_ALPHATEST_ON"
         ],
         "export": "Shader_Graphs_SafeLight-71.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "feb0e1d6c66eb410cf7e0e0af476a73c2a6da318be587b79a945cde7f9093721",
         "bytes": 10968
       },
@@ -11873,7 +12032,7 @@
           "_ALPHATEST_ON"
         ],
         "export": "Shader_Graphs_SafeLight-75.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "8a79cc8ec0c8343b4189da8ed4481076390b9a808add795d96f29d533869cc2a",
         "bytes": 6563
       },
@@ -11891,7 +12050,7 @@
           "_ALPHATEST_ON"
         ],
         "export": "Shader_Graphs_SafeLight-77.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "efb09e905e82140e00dd2a2f67b170091e2a29af2d0050166c444bf45a28350c",
         "bytes": 7721
       },
@@ -11909,7 +12068,7 @@
           "_ALPHATEST_ON"
         ],
         "export": "Shader_Graphs_SafeLight-81.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "7032a2e08cee59758f8d5b37112ae579149a7942c20a695817ab116e5ca6eed2",
         "bytes": 9231
       },
@@ -11927,7 +12086,7 @@
           "_ALPHATEST_ON"
         ],
         "export": "Shader_Graphs_SafeLight-85.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "1d5425c422db97ea75004737a05b6de98c40ca10d8ba3c3dd46c72fca5bccaf5",
         "bytes": 7301
       }
@@ -11937,6 +12096,12 @@
     "name": "Shader Graphs/Soil",
     "file": "2372aa9cdf0414e66a113b594f9e237d",
     "path_id": 1,
+    "material_variants": [
+      {
+        "material": "Material/soil_Mat.mat",
+        "keywords": []
+      }
+    ],
     "raw_sha256": "d1af677e730e85433634ee017121c2f5892b9c3bd3987424e413045795c9bb05",
     "platforms": [
       9,
@@ -12433,6 +12598,12 @@
     "name": "Shader Graphs/UVRotation",
     "file": "sharedassets0.assets.split0",
     "path_id": 2626,
+    "material_variants": [
+      {
+        "material": "Material/TopLight.mat",
+        "keywords": []
+      }
+    ],
     "raw_sha256": "93b1511551a2d081885925f27061330769c2197e8d77582b891ab3a9141eef4d",
     "platforms": [
       9,
@@ -12683,6 +12854,12 @@
     "name": "Shader Graphs/WaterShader",
     "file": "dd97de70edf8a4141bee758a2efe7ff8",
     "path_id": 2,
+    "material_variants": [
+      {
+        "material": "Material/lilypondWater1.mat",
+        "keywords": []
+      }
+    ],
     "raw_sha256": "d98fa02de9dd1fdb3fa298d0cd34f72498c65492f9360a64f9a60ab4e6ee3a31",
     "platforms": [
       9,
@@ -13158,9 +13335,97 @@
     ]
   },
   {
+    "name": "Skybox/Procedural",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2628,
+    "material_variants": [
+      {
+        "material": "sharedassets0.assets:7 (Default-Skybox)",
+        "keywords": [
+          "_SUNDISK_SIMPLE"
+        ]
+      }
+    ],
+    "raw_sha256": "e5e8342516386e6f9bd7a09c5a33f0c0be0f6d186e45aa8839c5271045fb51e4",
+    "platforms": [
+      9,
+      18
+    ],
+    "variants": [
+      {
+        "index": 3,
+        "keywords": [
+          "_SUNDISK_NONE"
+        ],
+        "export": "Skybox_Procedural-3.glsl",
+        "retained": true,
+        "sha256": "c2af6a92d3b081ed61e97d9c64905abc75ba691d2034c49c6aa5c20940d26f2c",
+        "bytes": 10050
+      },
+      {
+        "index": 4,
+        "keywords": [
+          "_SUNDISK_SIMPLE"
+        ],
+        "export": "Skybox_Procedural-4.glsl",
+        "retained": true,
+        "sha256": "8416d685a5ba419c4a373588bb64701d7477c69eba46fe8c51d27f91e486ae98",
+        "bytes": 11834
+      },
+      {
+        "index": 5,
+        "keywords": [
+          "_SUNDISK_HIGH_QUALITY"
+        ],
+        "export": "Skybox_Procedural-5.glsl",
+        "retained": true,
+        "sha256": "fa410231588f08ec9596465617a3f6a3ef2186548f2e4e9b208be2e403f3968c",
+        "bytes": 12235
+      }
+    ]
+  },
+  {
     "name": "Universal Render Pipeline/Autodesk Interactive/AutodeskInteractive-Volx",
     "file": "sharedassets0.assets.split0",
     "path_id": 2627,
+    "material_variants": [
+      {
+        "material": "Material/0-red.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/1-green.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/2-blue.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/3-yellow.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/4-purple.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/5-aqua.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/6-white.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/7-black.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/GoldenMaterial.mat",
+        "keywords": []
+      }
+    ],
     "raw_sha256": "9bc9ad62b87036086240947a97c949a94fe0ac92ce5b5c462c1430824b0b919a",
     "platforms": [
       9,
@@ -13657,6 +13922,246 @@
     "name": "Universal Render Pipeline/Lit",
     "file": "sharedassets0.assets.split0",
     "path_id": 2649,
+    "material_variants": [
+      {
+        "material": "Material/Bird_Mat.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/Bomb_Rope.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/Bulb_TC_Mat.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/Car-GarageMaterial.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/Carrot_Mat.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/Clam_Mat.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/Deactivate_Light.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/DollOrange 1.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/DollOrange 2.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/DollOrange 3.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/DollOrange.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/DrillSpinner_Alpha.mat",
+        "keywords": [
+          "_ALPHAPREMULTIPLY_ON",
+          "_SURFACE_TYPE_TRANSPARENT"
+        ]
+      },
+      {
+        "material": "Material/Drill_Vehicle.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/Drone_Mat.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/FireCracker_Generator_Mat.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/FireCracker_Glow.mat",
+        "keywords": [
+          "_EMISSION",
+          "_SURFACE_TYPE_TRANSPARENT"
+        ]
+      },
+      {
+        "material": "Material/FireCracker_Mat.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/Fridge.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/GemBox.mat",
+        "keywords": [
+          "_EMISSION",
+          "_ENVIRONMENTREFLECTIONS_OFF",
+          "_SPECULARHIGHLIGHTS_OFF"
+        ]
+      },
+      {
+        "material": "Material/Gold_Mat.mat",
+        "keywords": [
+          "_EMISSION",
+          "_SPECULAR_SETUP"
+        ]
+      },
+      {
+        "material": "Material/HexGenerator_Mat.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/Honey_Comb.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/IglooPenguin.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/LED_Light.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/Light.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/Lit.mat",
+        "keywords": []
+      },
+      {
+        "material": "Material/Marshmellow_Tex.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/MistryBox.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/MoleGround.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/Nest_Mat.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/PoolTile.mat",
+        "keywords": [
+          "_EMISSION",
+          "_ENVIRONMENTREFLECTIONS_OFF",
+          "_SMOOTHNESS_TEXTURE_ALBEDO_CHANNEL_A"
+        ]
+      },
+      {
+        "material": "Material/Pooltile-Transparent.mat",
+        "keywords": [
+          "_EMISSION",
+          "_ENVIRONMENTREFLECTIONS_OFF",
+          "_SMOOTHNESS_TEXTURE_ALBEDO_CHANNEL_A",
+          "_SPECULAR_SETUP"
+        ]
+      },
+      {
+        "material": "Material/PopCorn_Cup_Mat.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/PropellerBlur.mat",
+        "keywords": [
+          "_EMISSION",
+          "_SURFACE_TYPE_TRANSPARENT"
+        ]
+      },
+      {
+        "material": "Material/Rabbit_Mat.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/RocketLauncher.mat",
+        "keywords": [
+          "_EMISSION",
+          "_SMOOTHNESS_TEXTURE_ALBEDO_CHANNEL_A"
+        ]
+      },
+      {
+        "material": "Material/SeedBox.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/SoilWithBomb_Mat.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/WhackaMole_Material.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      }
+    ],
     "raw_sha256": "398fa91fade12a1dd2ca72cc757c109e223515957dc79147ecebb3f581107d4d",
     "platforms": [
       9,
@@ -15073,7 +15578,7 @@
           "_SPECULAR_SETUP"
         ],
         "export": "Universal_Render_Pipeline_Lit-322.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "2aada3dfa58dfb629ebb8de49e79a99937947a9ab346b24bfeffffb5249e8dbc",
         "bytes": 14780
       },
@@ -15099,7 +15604,7 @@
           "_SPECULAR_SETUP"
         ],
         "export": "Universal_Render_Pipeline_Lit-324.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "280010a2b4b88744f7398275e9b6d026272a786a77957a1ff3c8f5430c3bdc10",
         "bytes": 15605
       },
@@ -15141,7 +15646,7 @@
           "_SPECULARHIGHLIGHTS_OFF"
         ],
         "export": "Universal_Render_Pipeline_Lit-327.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "d84a4a266a4e138b06e9a673364b84cb90b0abcc413e87fc0d3cc3b57bc61c4d",
         "bytes": 13783
       },
@@ -15166,7 +15671,7 @@
           "_SMOOTHNESS_TEXTURE_ALBEDO_CHANNEL_A"
         ],
         "export": "Universal_Render_Pipeline_Lit-329.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "563df1f101350e6440b8a1322a6096ce7204520da582a87cb9eb07b87bd397b3",
         "bytes": 14994
       },
@@ -15178,7 +15683,7 @@
           "_SMOOTHNESS_TEXTURE_ALBEDO_CHANNEL_A"
         ],
         "export": "Universal_Render_Pipeline_Lit-330.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "317c65ee3aa355a5b075f42b770582e0b8b4b1bf9611ad452faba345a8d75432",
         "bytes": 15936
       },
@@ -15190,7 +15695,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Lit-331.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "6d5ccce8987e40a76786b16225d7297d2fdffca722950310a4d28c73b855a7cb",
         "bytes": 15835
       },
@@ -15201,7 +15706,7 @@
           "_EMISSION"
         ],
         "export": "Universal_Render_Pipeline_Lit-332.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "6d5ccce8987e40a76786b16225d7297d2fdffca722950310a4d28c73b855a7cb",
         "bytes": 15835
       },
@@ -15225,7 +15730,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Lit-334.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "04e97d6a4d036ed0d7ef83d46f6281b16dcfd6d2d5823ebd1f03c1f3e1d347f6",
         "bytes": 15648
       },
@@ -17213,7 +17718,7 @@
           "_SPECULAR_SETUP"
         ],
         "export": "Universal_Render_Pipeline_Lit-462.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "fbaff965ba8d2eeba1d63133281e7551dd13bf7b7d6cce5f9c752c7e07730118",
         "bytes": 32580
       },
@@ -17243,7 +17748,7 @@
           "_SPECULAR_SETUP"
         ],
         "export": "Universal_Render_Pipeline_Lit-464.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "29d8f7db544673912145af627ec124421c3a90aba962c8ad99b7353cf2fc075c",
         "bytes": 33463
       },
@@ -17291,7 +17796,7 @@
           "_SPECULARHIGHLIGHTS_OFF"
         ],
         "export": "Universal_Render_Pipeline_Lit-467.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "4a4f967759828ef7effbc824156e2619a08b3a6a9adba543ea3952cfa9dfd62e",
         "bytes": 31773
       },
@@ -17320,7 +17825,7 @@
           "_SMOOTHNESS_TEXTURE_ALBEDO_CHANNEL_A"
         ],
         "export": "Universal_Render_Pipeline_Lit-469.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "a4a313470594cf4a3889343da05c45af6f88f97e59ff58327b402db1f9138e47",
         "bytes": 32811
       },
@@ -17334,7 +17839,7 @@
           "_SMOOTHNESS_TEXTURE_ALBEDO_CHANNEL_A"
         ],
         "export": "Universal_Render_Pipeline_Lit-470.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "b58294ecdca53239e7cca80d9f491c126ed00cb10867edb5e1bbd1c3faf5b370",
         "bytes": 33740
       },
@@ -17348,7 +17853,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Lit-471.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "e27683e0c90a6be37294729b4e264ecdf2e533db61b769345ffa916fce1ced36",
         "bytes": 33744
       },
@@ -17361,7 +17866,7 @@
           "_SHADOWS_SOFT"
         ],
         "export": "Universal_Render_Pipeline_Lit-472.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "e27683e0c90a6be37294729b4e264ecdf2e533db61b769345ffa916fce1ced36",
         "bytes": 33744
       },
@@ -17389,7 +17894,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Lit-474.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "4dc70fe342516477beda1c65aae4e0c542f7cdeb97c027c218a7fa99aa02124c",
         "bytes": 33559
       },
@@ -17620,7 +18125,7 @@
           "_SPECULAR_SETUP"
         ],
         "export": "Universal_Render_Pipeline_Lit-490.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "4926d45d312deb323b9243c73fe0f28e5b73633112fd6a51bfd228dee1ae10bb",
         "bytes": 17824
       },
@@ -17648,7 +18153,7 @@
           "_SPECULAR_SETUP"
         ],
         "export": "Universal_Render_Pipeline_Lit-492.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "83e915127358c779f3c16c6553cbf5dcef006a6e3877596a053a6b449a6fc267",
         "bytes": 18692
       },
@@ -17693,7 +18198,7 @@
           "_SPECULARHIGHLIGHTS_OFF"
         ],
         "export": "Universal_Render_Pipeline_Lit-495.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "5ad3001f70b0bcc11f0a37526b14092d6f6d976f94a69d246c917ec5d2ef95d6",
         "bytes": 16880
       },
@@ -17720,7 +18225,7 @@
           "_SMOOTHNESS_TEXTURE_ALBEDO_CHANNEL_A"
         ],
         "export": "Universal_Render_Pipeline_Lit-497.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "e8f6edd4ae33a2f85219a8f173787373257f66b2a2e470f76a821d5e463b5d4c",
         "bytes": 18038
       },
@@ -17733,7 +18238,7 @@
           "_SMOOTHNESS_TEXTURE_ALBEDO_CHANNEL_A"
         ],
         "export": "Universal_Render_Pipeline_Lit-498.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "7c8e6fec5dc6857b8bf086154c38f7677fca06ac97299e5ed49cb35b202a0845",
         "bytes": 18984
       },
@@ -17746,7 +18251,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Lit-499.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "a818947badb323a2d981786983ca1ada0f3a527ce303aea6f91a13637371f7e0",
         "bytes": 18941
       },
@@ -17758,7 +18263,7 @@
           "_MAIN_LIGHT_SHADOWS_CASCADE"
         ],
         "export": "Universal_Render_Pipeline_Lit-500.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "a818947badb323a2d981786983ca1ada0f3a527ce303aea6f91a13637371f7e0",
         "bytes": 18941
       },
@@ -17784,7 +18289,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Lit-502.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "e5e95e3124d2cfc6dbc1eca6a1bea0634ef0c0eb815bf9f5f54df5f7dd6635bf",
         "bytes": 18776
       },
@@ -19773,7 +20278,7 @@
           "_SPECULAR_SETUP"
         ],
         "export": "Universal_Render_Pipeline_Lit-630.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "f6a3bee255684077c8b8c799fef1c9123336de6baf6ebfc6ca7385c06e83d3c9",
         "bytes": 31170
       },
@@ -19803,7 +20308,7 @@
           "_SPECULAR_SETUP"
         ],
         "export": "Universal_Render_Pipeline_Lit-632.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "971e4ed91867fe71557b0c454adb20e7fc80888f021d563d933b1228618218fa",
         "bytes": 32060
       },
@@ -19851,7 +20356,7 @@
           "_SPECULARHIGHLIGHTS_OFF"
         ],
         "export": "Universal_Render_Pipeline_Lit-635.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "d628ba38ce9a7c9cf960045e1f608f50a81cff2fb1f2e6e5d21e70084af82903",
         "bytes": 30438
       },
@@ -19880,7 +20385,7 @@
           "_SMOOTHNESS_TEXTURE_ALBEDO_CHANNEL_A"
         ],
         "export": "Universal_Render_Pipeline_Lit-637.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "8d36db7df3a36b3dd8dfae345c5635fbba0a93a0462f5e7e9f5e343b2633f068",
         "bytes": 31483
       },
@@ -19894,7 +20399,7 @@
           "_SMOOTHNESS_TEXTURE_ALBEDO_CHANNEL_A"
         ],
         "export": "Universal_Render_Pipeline_Lit-638.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "3585cb21c472ee50b69ca5ed87100689bdc77225cee56c492f4eda199935cb81",
         "bytes": 32422
       },
@@ -19908,7 +20413,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Lit-639.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "2b259a49f1f2cf25be46c6c184ee4406a737c2eb3bc73b09e1b68316b4bb4c54",
         "bytes": 32456
       },
@@ -19921,7 +20426,7 @@
           "_SHADOWS_SOFT"
         ],
         "export": "Universal_Render_Pipeline_Lit-640.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "2b259a49f1f2cf25be46c6c184ee4406a737c2eb3bc73b09e1b68316b4bb4c54",
         "bytes": 32456
       },
@@ -19949,7 +20454,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Lit-642.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "d719d53c646dc355e536d415f0965282e7d1047eab6248400250571d8fe3e3e1",
         "bytes": 32234
       },
@@ -20180,7 +20685,7 @@
           "_SPECULAR_SETUP"
         ],
         "export": "Universal_Render_Pipeline_Lit-658.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "3bec05f70b9480c8b6ba42462a0737da9b5bab1ecd19d2749edcb8e330e119dc",
         "bytes": 16301
       },
@@ -20208,7 +20713,7 @@
           "_SPECULAR_SETUP"
         ],
         "export": "Universal_Render_Pipeline_Lit-660.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "9003e7f73f093bd0cc80e4fac0cea5afed246a86b14e25f1a066cddd9610487a",
         "bytes": 17154
       },
@@ -20253,7 +20758,7 @@
           "_SPECULARHIGHLIGHTS_OFF"
         ],
         "export": "Universal_Render_Pipeline_Lit-663.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "1924a1f583d1be3adf44cad83de343f3daedb2855e3d53a531529c518326a32d",
         "bytes": 15372
       },
@@ -20280,7 +20785,7 @@
           "_SMOOTHNESS_TEXTURE_ALBEDO_CHANNEL_A"
         ],
         "export": "Universal_Render_Pipeline_Lit-665.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "8833438d66310651ab7c1a518279c6081d4f3b1ef655d67f8e0d80765c498543",
         "bytes": 16496
       },
@@ -20293,7 +20798,7 @@
           "_SMOOTHNESS_TEXTURE_ALBEDO_CHANNEL_A"
         ],
         "export": "Universal_Render_Pipeline_Lit-666.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "93ccb32443b19f63b61466d9426855afff40c231fe3def2713e6eb443652b0a4",
         "bytes": 17518
       },
@@ -20306,7 +20811,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Lit-667.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "b367ba816654b32032a1444e2e05bd670dc21f329829b016c557d1e7785ae12c",
         "bytes": 17384
       },
@@ -20318,7 +20823,7 @@
           "_MAIN_LIGHT_SHADOWS"
         ],
         "export": "Universal_Render_Pipeline_Lit-668.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "b367ba816654b32032a1444e2e05bd670dc21f329829b016c557d1e7785ae12c",
         "bytes": 17384
       },
@@ -20344,7 +20849,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Lit-670.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "01560f5083774bda4ef015f999cb65daa42d884448f82bd8785224fbea06632a",
         "bytes": 17197
       },
@@ -20490,7 +20995,7 @@
           "_EMISSION"
         ],
         "export": "Universal_Render_Pipeline_Lit-694.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "1d1ad179e8a1a14ada65f386b54f7b2ab9619f4e0c103d774c8854357a3ce618",
         "bytes": 9882
       },
@@ -20501,7 +21006,7 @@
           "_SMOOTHNESS_TEXTURE_ALBEDO_CHANNEL_A"
         ],
         "export": "Universal_Render_Pipeline_Lit-695.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "d619f490d1fe3e3a84d97b1917b02c624093750eb7e4a56937c7d5b725b84e7d",
         "bytes": 9892
       },
@@ -20512,7 +21017,7 @@
           "_SPECULAR_SETUP"
         ],
         "export": "Universal_Render_Pipeline_Lit-696.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "eaf860088cd9334513248069d9454d23b105096531c9251fe85a0622faa6d208",
         "bytes": 9696
       },
@@ -20564,6 +21069,14 @@
     "name": "Universal Render Pipeline/Particles/Unlit",
     "file": "sharedassets0.assets.split0",
     "path_id": 2634,
+    "material_variants": [
+      {
+        "material": "Material/PolySolidRough_0.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      }
+    ],
     "raw_sha256": "d36cb7426e2edfa4816875446c5d2289833809f45be3e2cc01fd4b00536b6097",
     "platforms": [
       9,
@@ -20584,7 +21097,7 @@
           "_EMISSION"
         ],
         "export": "Universal_Render_Pipeline_Particles_Unlit-11.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "6c9ec7d9422b988611702774196b577b4b4a32adc6ecfee66be737792d32cbb6",
         "bytes": 6801
       },
@@ -20946,6 +21459,196 @@
     "name": "Universal Render Pipeline/Simple Lit",
     "file": "sharedassets0.assets.split0",
     "path_id": 2648,
+    "material_variants": [
+      {
+        "material": "Material/BallColour.mat",
+        "keywords": [
+          "_SPECULAR_COLOR"
+        ]
+      },
+      {
+        "material": "Material/Camera.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/Camera_tile_Gray.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/Carpet.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/Carpet_Roll.mat",
+        "keywords": [
+          "_EMISSION",
+          "_SPECULAR_COLOR"
+        ]
+      },
+      {
+        "material": "Material/Cloud.mat",
+        "keywords": [
+          "_EMISSION",
+          "_SURFACE_TYPE_TRANSPARENT"
+        ]
+      },
+      {
+        "material": "Material/Cloud_0.mat",
+        "keywords": [
+          "_EMISSION",
+          "_SURFACE_TYPE_TRANSPARENT"
+        ]
+      },
+      {
+        "material": "Material/CloverLeaf.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/CloverLeaf_Shadow.mat",
+        "keywords": [
+          "_SURFACE_TYPE_TRANSPARENT"
+        ]
+      },
+      {
+        "material": "Material/Crown.mat",
+        "keywords": [
+          "_EMISSION",
+          "_SPECULAR_COLOR"
+        ]
+      },
+      {
+        "material": "Material/Cupboard_Wood.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/Dice_Material.mat",
+        "keywords": [
+          "_EMISSION",
+          "_SPECGLOSSMAP"
+        ]
+      },
+      {
+        "material": "Material/GrassDark.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/GrassLIght.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/Jellly_HiLight.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/Jellly_Mat_0.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/Kattle-Mat.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/LIght_Off.mat",
+        "keywords": [
+          "_EMISSION",
+          "_SURFACE_TYPE_TRANSPARENT"
+        ]
+      },
+      {
+        "material": "Material/Orange_Glow_Mat.mat",
+        "keywords": [
+          "_RECEIVE_SHADOWS_OFF",
+          "_SURFACE_TYPE_TRANSPARENT"
+        ]
+      },
+      {
+        "material": "Material/Patel_unfill.mat",
+        "keywords": [
+          "_EMISSION",
+          "_SPECULAR_COLOR"
+        ]
+      },
+      {
+        "material": "Material/Podium.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/PopMachine_mat 1.mat",
+        "keywords": [
+          "_EMISSION",
+          "_SPECULAR_COLOR"
+        ]
+      },
+      {
+        "material": "Material/PopMachine_mat.mat",
+        "keywords": [
+          "_EMISSION",
+          "_SPECULAR_COLOR"
+        ]
+      },
+      {
+        "material": "Material/Pot.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/RedGlow.mat",
+        "keywords": [
+          "_EMISSION",
+          "_RECEIVE_SHADOWS_OFF",
+          "_SURFACE_TYPE_TRANSPARENT"
+        ]
+      },
+      {
+        "material": "Material/SafeBox_Mat.mat",
+        "keywords": [
+          "_EMISSION",
+          "_SPECGLOSSMAP"
+        ]
+      },
+      {
+        "material": "Material/SpringPunch.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      },
+      {
+        "material": "Material/Toaster_Mat.mat",
+        "keywords": [
+          "_EMISSION",
+          "_SPECGLOSSMAP"
+        ]
+      },
+      {
+        "material": "Material/Toaster_Tle.mat",
+        "keywords": [
+          "_EMISSION"
+        ]
+      }
+    ],
     "raw_sha256": "86a1e0ef141eb0d5f3d53a9e6b23d397ee8de2e8ee2522dc874b87b521cff261",
     "platforms": [
       9,
@@ -22228,7 +22931,7 @@
           "_SPECULAR_COLOR"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-253.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "47df89c87608a71b5f38c068e604e540f08fc9935dc1b8800d49793a5b49c04e",
         "bytes": 12062
       },
@@ -22239,7 +22942,7 @@
           "_SPECULAR_COLOR"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-254.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "c29d68815bd3c5a339e433a8931a20f8af8fd252f1fe199b1ac7c92b797e035b",
         "bytes": 11821
       },
@@ -22251,7 +22954,7 @@
           "_SPECGLOSSMAP"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-255.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "e5be869bcd99a9fba9208f25bc485b293f3af35fa2e982923a354a70302dfccb",
         "bytes": 12230
       },
@@ -22276,7 +22979,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-257.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "061b67f2427b3f993dd55751c63410f45e3792042ad61292afc38311ed8cb53d",
         "bytes": 10558
       },
@@ -22288,7 +22991,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-258.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "061b67f2427b3f993dd55751c63410f45e3792042ad61292afc38311ed8cb53d",
         "bytes": 10558
       },
@@ -22300,7 +23003,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-259.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "fcead4a8eaa2395b5861c93efc357c1b43346e6757b3b20f2afbb063ed4114c4",
         "bytes": 10317
       },
@@ -22311,7 +23014,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-260.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "fcead4a8eaa2395b5861c93efc357c1b43346e6757b3b20f2afbb063ed4114c4",
         "bytes": 10317
       },
@@ -22334,7 +23037,7 @@
           "_EMISSION"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-262.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "061b67f2427b3f993dd55751c63410f45e3792042ad61292afc38311ed8cb53d",
         "bytes": 10558
       },
@@ -24135,7 +24838,7 @@
           "_SPECULAR_COLOR"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-383.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "186f22a9775c21ba7e7eb459508abe8259179747930fd57ecb41befc7b0ee6e8",
         "bytes": 29825
       },
@@ -24148,7 +24851,7 @@
           "_SPECULAR_COLOR"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-384.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "0e8a1c719c680533a0a8b06e5beffb8e60f03d40fc14fb6d13c85f8b7370ad0b",
         "bytes": 29524
       },
@@ -24162,7 +24865,7 @@
           "_SPECGLOSSMAP"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-385.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "91562ff6bcf80cf6b096a7e5543c0bba3ac6356126769beac5891b80e836d15e",
         "bytes": 30174
       },
@@ -24191,7 +24894,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-387.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "061b67f2427b3f993dd55751c63410f45e3792042ad61292afc38311ed8cb53d",
         "bytes": 10558
       },
@@ -24205,7 +24908,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-388.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "0021bf587337b38a40159cec98f648f13f61b18925bc00a45690d2a2d7586759",
         "bytes": 28389
       },
@@ -24219,7 +24922,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-389.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "fcead4a8eaa2395b5861c93efc357c1b43346e6757b3b20f2afbb063ed4114c4",
         "bytes": 10317
       },
@@ -24232,7 +24935,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-390.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "bdce85a95ed438e4621ae86a9877e4d94bbdee8cc5c6cbc395b231dc00ffec33",
         "bytes": 28083
       },
@@ -24259,7 +24962,7 @@
           "_SHADOWS_SOFT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-392.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "0021bf587337b38a40159cec98f648f13f61b18925bc00a45690d2a2d7586759",
         "bytes": 28389
       },
@@ -24494,7 +25197,7 @@
           "_SPECULAR_COLOR"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-409.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "0ba89f4ff6ae918828689f4de9bb26337f92b979ce61d784daae26531dcf91b9",
         "bytes": 15235
       },
@@ -24506,7 +25209,7 @@
           "_SPECULAR_COLOR"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-410.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "8bfb7d1916030fa5aa9d664a684385398033c1c062bea3aec1269b9cecd81aa6",
         "bytes": 15016
       },
@@ -24519,7 +25222,7 @@
           "_SPECGLOSSMAP"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-411.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "cd2459f35752248533fbcfc500fcbbd260ce493bb31f0c8ba9c8b0e6308ca276",
         "bytes": 15403
       },
@@ -24546,7 +25249,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-413.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "061b67f2427b3f993dd55751c63410f45e3792042ad61292afc38311ed8cb53d",
         "bytes": 10558
       },
@@ -24559,7 +25262,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-414.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "dbe9dbb15efdccc7b543f79219dd1ac87c5d02d2807af39ea28d96881fbf14bf",
         "bytes": 13822
       },
@@ -24572,7 +25275,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-415.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "fcead4a8eaa2395b5861c93efc357c1b43346e6757b3b20f2afbb063ed4114c4",
         "bytes": 10317
       },
@@ -24584,7 +25287,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-416.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "557c00857b281b682a1a35166cc5b54ba971200334c1331240fdae548ef37dc9",
         "bytes": 13603
       },
@@ -24609,7 +25312,7 @@
           "_MAIN_LIGHT_SHADOWS_CASCADE"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-418.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "dbe9dbb15efdccc7b543f79219dd1ac87c5d02d2807af39ea28d96881fbf14bf",
         "bytes": 13822
       },
@@ -26411,7 +27114,7 @@
           "_SPECULAR_COLOR"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-539.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "1812023b334311273139586f49f884b725466ff8312829926d5b6db173b3db86",
         "bytes": 28421
       },
@@ -26424,7 +27127,7 @@
           "_SPECULAR_COLOR"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-540.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "884a8d9fb7cdd751dc661ff5595d7c3795a4fbda0084022664fa8d2f6e955847",
         "bytes": 28263
       },
@@ -26438,7 +27141,7 @@
           "_SPECGLOSSMAP"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-541.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "0db54dfd280456d070aebc519fa148525f93bff49cd6876b32eff1465d8905b5",
         "bytes": 28665
       },
@@ -26467,7 +27170,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-543.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "061b67f2427b3f993dd55751c63410f45e3792042ad61292afc38311ed8cb53d",
         "bytes": 10558
       },
@@ -26481,7 +27184,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-544.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "3c1c3cb37a827dc01e4e7aa38a69f5dc46b7b92662947c30bda28bd9b2188ff7",
         "bytes": 26983
       },
@@ -26495,7 +27198,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-545.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "fcead4a8eaa2395b5861c93efc357c1b43346e6757b3b20f2afbb063ed4114c4",
         "bytes": 10317
       },
@@ -26508,7 +27211,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-546.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "1cc4b006e5f7706ce99ed3684ce073f51a66f71e3b4ca0338db875eb0aaa54ee",
         "bytes": 26820
       },
@@ -26535,7 +27238,7 @@
           "_SHADOWS_SOFT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-548.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "3c1c3cb37a827dc01e4e7aa38a69f5dc46b7b92662947c30bda28bd9b2188ff7",
         "bytes": 26983
       },
@@ -26770,7 +27473,7 @@
           "_SPECULAR_COLOR"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-565.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "5d4d4920ad3e834b3ca5322d6a751d35f838cf616c768f29c5fbcf4a73b32ec6",
         "bytes": 13733
       },
@@ -26782,7 +27485,7 @@
           "_SPECULAR_COLOR"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-566.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "202928333b58d200ebd7bdbc156f12e965f04c6c802f0d070e0a501fae5c21b9",
         "bytes": 13492
       },
@@ -26795,7 +27498,7 @@
           "_SPECGLOSSMAP"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-567.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "a42ccb97dce9becc96ee4aaa5877509c45e85674b7f3816161418122f5f409c3",
         "bytes": 13901
       },
@@ -26822,7 +27525,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-569.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "061b67f2427b3f993dd55751c63410f45e3792042ad61292afc38311ed8cb53d",
         "bytes": 10558
       },
@@ -26835,7 +27538,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-570.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "3407c6aa9705dc349a0aaa7c5839cf66889d09592cc85e81d8626cc9d6564afa",
         "bytes": 12295
       },
@@ -26848,7 +27551,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-571.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "fcead4a8eaa2395b5861c93efc357c1b43346e6757b3b20f2afbb063ed4114c4",
         "bytes": 10317
       },
@@ -26860,7 +27563,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-572.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "95a005b6969ad157d2151c62b9a34ecfc9e06d9ca8311b7227b17cc13ebd048a",
         "bytes": 12054
       },
@@ -26885,7 +27588,7 @@
           "_MAIN_LIGHT_SHADOWS"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-574.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "3407c6aa9705dc349a0aaa7c5839cf66889d09592cc85e81d8626cc9d6564afa",
         "bytes": 12295
       },
@@ -26968,7 +27671,7 @@
           "_EMISSION"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-590.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "a23613c5b512656e627188091c9e1a8feb86488679f1eb424babbbc1460e3c1e",
         "bytes": 7993
       },
@@ -26979,7 +27682,7 @@
           "_SPECGLOSSMAP"
         ],
         "export": "Universal_Render_Pipeline_Simple_Lit-591.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "a23613c5b512656e627188091c9e1a8feb86488679f1eb424babbbc1460e3c1e",
         "bytes": 7993
       },
@@ -27007,6 +27710,44 @@
     "name": "Universal Render Pipeline/Unlit",
     "file": "sharedassets0.assets.split0",
     "path_id": 2642,
+    "material_variants": [
+      {
+        "material": "Material/Cloud-02 1.mat",
+        "keywords": [
+          "_SURFACE_TYPE_TRANSPARENT"
+        ]
+      },
+      {
+        "material": "Material/Cloud-02.mat",
+        "keywords": [
+          "_SURFACE_TYPE_TRANSPARENT"
+        ]
+      },
+      {
+        "material": "Material/LockedStackHighlight.mat",
+        "keywords": [
+          "_SURFACE_TYPE_TRANSPARENT"
+        ]
+      },
+      {
+        "material": "Material/Shadow.mat",
+        "keywords": [
+          "_SURFACE_TYPE_TRANSPARENT"
+        ]
+      },
+      {
+        "material": "Material/Shadow_0.mat",
+        "keywords": [
+          "_SURFACE_TYPE_TRANSPARENT"
+        ]
+      },
+      {
+        "material": "Material/SkidMarks.mat",
+        "keywords": [
+          "_SURFACE_TYPE_TRANSPARENT"
+        ]
+      }
+    ],
     "raw_sha256": "3ccdf160cc0c13dfded2a543f333bb79d472d49fb805376877e4636038e08737",
     "platforms": [
       9,
@@ -27027,7 +27768,7 @@
           "_SURFACE_TYPE_TRANSPARENT"
         ],
         "export": "Universal_Render_Pipeline_Unlit-2.glsl",
-        "retained": false,
+        "retained": true,
         "sha256": "af136d4773ac092c3a364e6c6b362a915844131331774c9b4a88866c30d9e5d8",
         "bytes": 6202
       },
