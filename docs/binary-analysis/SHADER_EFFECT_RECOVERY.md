@@ -185,3 +185,8 @@ rtk proxy python3 scripts/inspect_hexa_shader_effects.py
 ```
 
 Python 环境需安装兼容版本的 UnityPy。脚本会验证解压长度、条目边界、代码长度、关键字、UV 拟合误差和代表变体中的关键表达式；这些是静态提取验证，不代表运行渲染测试。
+
+
+## 2026-12-12 扩展编译程序取证
+
+原包 110 种 Shader 的索引及工程依赖的 21 种 Shader / 1822 个 GLES3 变体散列已归入 [compiled-shader-recovery](compiled-shader-recovery/README.md)。代表程序文本 108 份；完整变体可由 `scripts/recover_hexa_compiled_shaders.py --all-variants` 重建。导出恒白桩不表示原包丢失编译程序。运行时 URP 移植与游戏画面验收由父工程记录。

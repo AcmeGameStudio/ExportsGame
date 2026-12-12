@@ -1,0 +1,552 @@
+[
+  {
+    "name": "AssetKits/Additive",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2651
+  },
+  {
+    "name": "Custom/CellShader",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2641
+  },
+  {
+    "name": "Custom/UI_AlwaysOnTop",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 27
+  },
+  {
+    "name": "FlatKit/Stylized Surface",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2653
+  },
+  {
+    "name": "FlatKit/Stylized Surface With Outline",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2658
+  },
+  {
+    "name": "Hidden/Core/FallbackError",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 13
+  },
+  {
+    "name": "Hidden/Core/VrsVisualization",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 16
+  },
+  {
+    "name": "Hidden/CoreSRP/CoreCopy",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 9
+  },
+  {
+    "name": "Hidden/FlatKit/CopyTexture",
+    "file": "e05a9f4f2755f3941a86a256f16c0d82",
+    "path_id": 1
+  },
+  {
+    "name": "Hidden/FlatKit/FogFilter",
+    "file": "6eb928abe872c4fd5a7acead14922715",
+    "path_id": 1
+  },
+  {
+    "name": "Hidden/FlatKit/OutlineFilter",
+    "file": "2e4419296dd04b32bcc48a56ac645aa9",
+    "path_id": 1
+  },
+  {
+    "name": "Hidden/Shader Graph/FallbackError",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2655
+  },
+  {
+    "name": "Hidden/TerrainEngine/Details/UniversalPipeline/BillboardWavingDoublePass",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 12
+  },
+  {
+    "name": "Hidden/TerrainEngine/Details/UniversalPipeline/Vertexlit",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 32
+  },
+  {
+    "name": "Hidden/TerrainEngine/Details/UniversalPipeline/WavingDoublePass",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 28
+  },
+  {
+    "name": "Hidden/UI Default (Soft Masked)",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2647
+  },
+  {
+    "name": "Hidden/UI Default ETC1 (Soft Masked)",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2650
+  },
+  {
+    "name": "Hidden/Universal Render Pipeline/CameraMotionVectors",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 21
+  },
+  {
+    "name": "Hidden/Universal Render Pipeline/ClusterDeferred",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 11
+  },
+  {
+    "name": "Hidden/Universal Render Pipeline/CopyDepth",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 26
+  },
+  {
+    "name": "Hidden/Universal Render Pipeline/DBufferClear",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 31
+  },
+  {
+    "name": "Hidden/Universal Render Pipeline/Debug/DebugReplacement",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 23
+  },
+  {
+    "name": "Hidden/Universal Render Pipeline/FallbackError",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 29
+  },
+  {
+    "name": "Hidden/Universal Render Pipeline/Sampling",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 7
+  },
+  {
+    "name": "Hidden/Universal Render Pipeline/StencilDeferred",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 30
+  },
+  {
+    "name": "Hidden/Universal Render Pipeline/StencilDitherMaskSeed",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 18
+  },
+  {
+    "name": "Hidden/Universal Render Pipeline/XR/XRMirrorView",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 25
+  },
+  {
+    "name": "Hidden/Universal Render Pipeline/XR/XRMotionVector",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 33
+  },
+  {
+    "name": "Hidden/Universal Render Pipeline/XR/XROcclusionMesh",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 14
+  },
+  {
+    "name": "Hidden/Universal/BlitHDROverlay",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 20
+  },
+  {
+    "name": "Hidden/Universal/CoreBlit",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 19
+  },
+  {
+    "name": "Hidden/Universal/CoreBlitColorAndDepth",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 24
+  },
+  {
+    "name": "Hidden/Universal/HDRDebugView",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 15
+  },
+  {
+    "name": "Legacy Shaders/Particles/Additive",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2629
+  },
+  {
+    "name": "Legacy Shaders/Particles/Alpha Blended",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2630
+  },
+  {
+    "name": "Legacy Shaders/Particles/Alpha Blended Premultiply",
+    "file": "0000000000000000f000000000000000",
+    "path_id": 5
+  },
+  {
+    "name": "MPUI/Basic Procedural Image",
+    "file": "5309a3f903204db8982ae4b1954c6db2",
+    "path_id": 1
+  },
+  {
+    "name": "MPUI/Procedural Image",
+    "file": "0162a17359546d3479ae73858a9226ab",
+    "path_id": 1
+  },
+  {
+    "name": "MatCap/Vertex/Plain",
+    "file": "4a6aba8ad13e9704687a790b59eaf008",
+    "path_id": 1
+  },
+  {
+    "name": "MatCap/Vertex/Plain Additive",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2645
+  },
+  {
+    "name": "MatCap/Vertex/Textured Multiply",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2657
+  },
+  {
+    "name": "Mobile/Particles/Additive",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2632
+  },
+  {
+    "name": "Mobile/Particles/Alpha Blended",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2633
+  },
+  {
+    "name": "Particles/Standard Surface",
+    "file": "0000000000000000f000000000000000",
+    "path_id": 6
+  },
+  {
+    "name": "Particles/Standard Unlit",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2631
+  },
+  {
+    "name": "PolygonArsenal/PolyIntense",
+    "file": "94a9aa8a94e5b1b4d8c777819f86eb44",
+    "path_id": 1
+  },
+  {
+    "name": "PolygonArsenal/PolyRimLightTransparent",
+    "file": "db03092ff43bc9c43b267efcbfd3b0e7",
+    "path_id": 1
+  },
+  {
+    "name": "Shader Graphs/ArtisanGemShader",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2625
+  },
+  {
+    "name": "Shader Graphs/BulbShader",
+    "file": "8dfc218d3b475439fb8bca7b65fddce0",
+    "path_id": 1
+  },
+  {
+    "name": "Shader Graphs/CM_Glow",
+    "file": "cdf6d625aef34dc49b01bbe374b7f442",
+    "path_id": 1
+  },
+  {
+    "name": "Shader Graphs/Candymask",
+    "file": "bbeb306cba1a5dc43b4c575787252a85",
+    "path_id": 1
+  },
+  {
+    "name": "Shader Graphs/GemBallShader",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2623
+  },
+  {
+    "name": "Shader Graphs/GemShader",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2624
+  },
+  {
+    "name": "Shader Graphs/HG_LightBar_Shader",
+    "file": "f9b2c3e6b49e19049a49a3f262b87fce",
+    "path_id": 1
+  },
+  {
+    "name": "Shader Graphs/Honey",
+    "file": "482812d3a2ffe5f4f8394698107be24f",
+    "path_id": 1
+  },
+  {
+    "name": "Shader Graphs/Jelly_glow",
+    "file": "4375d94f9cc0ce645bfcd7a9f551bfc5",
+    "path_id": 1
+  },
+  {
+    "name": "Shader Graphs/NutShader",
+    "file": "e500bd210db64426ba6047e4e61544ab",
+    "path_id": 1
+  },
+  {
+    "name": "Shader Graphs/PopCorn_UVRotation 1",
+    "file": "50474719dbf314d868e42e43e5e4eedd",
+    "path_id": 1
+  },
+  {
+    "name": "Shader Graphs/Reveal_Shader",
+    "file": "953101d3477e86e469c9e0bb46b93258",
+    "path_id": 1
+  },
+  {
+    "name": "Shader Graphs/SafeLight",
+    "file": "4d93e4e98d9957f4b936a1d212361a6e",
+    "path_id": 1
+  },
+  {
+    "name": "Shader Graphs/Soil",
+    "file": "2372aa9cdf0414e66a113b594f9e237d",
+    "path_id": 1
+  },
+  {
+    "name": "Shader Graphs/UVRotation",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2626
+  },
+  {
+    "name": "Shader Graphs/WaterShader",
+    "file": "dd97de70edf8a4141bee758a2efe7ff8",
+    "path_id": 2
+  },
+  {
+    "name": "Shader Graphs/WaterShader_Orignal",
+    "file": "7e00605f70de6b3458d55a1a02a6035e",
+    "path_id": 2
+  },
+  {
+    "name": "Skybox/Procedural",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2628
+  },
+  {
+    "name": "Soft Mask/TextMeshPro/Bitmap",
+    "file": "8e282e9ac69ca4499a685ee235ec5833",
+    "path_id": 1
+  },
+  {
+    "name": "Soft Mask/TextMeshPro/Distance Field",
+    "file": "2929ef38e7e914b7fb02cc42a9051a36",
+    "path_id": 1
+  },
+  {
+    "name": "Soft Mask/TextMeshPro/Mobile/Bitmap",
+    "file": "c4f0a12fb2b9b4071b93b2f2a8f2ee91",
+    "path_id": 1
+  },
+  {
+    "name": "Soft Mask/TextMeshPro/Mobile/Distance Field",
+    "file": "527534c907f4b42cdbb4f0ef7127485a",
+    "path_id": 1
+  },
+  {
+    "name": "Soft Mask/TextMeshPro/Mobile/Distance Field - Masking",
+    "file": "c7f1fe2dfd9414552853dcbd1aa4c401",
+    "path_id": 1
+  },
+  {
+    "name": "Soft Mask/TextMeshPro/Sprite",
+    "file": "aabad52c03cbc4faa86935c61a7bfb7b",
+    "path_id": 1
+  },
+  {
+    "name": "TextMeshPro/Bitmap",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 8
+  },
+  {
+    "name": "TextMeshPro/Bitmap Custom Atlas",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2639
+  },
+  {
+    "name": "TextMeshPro/Distance Field",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 17
+  },
+  {
+    "name": "TextMeshPro/Distance Field SSD",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 10
+  },
+  {
+    "name": "TextMeshPro/Mobile/Distance Field",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 34
+  },
+  {
+    "name": "TextMeshPro/Sprite",
+    "file": "globalgamemanagers.assets.split0",
+    "path_id": 22
+  },
+  {
+    "name": "UI Extensions/Particles/Additive",
+    "file": "e064104788d94b349ab13141a30b5660",
+    "path_id": 1
+  },
+  {
+    "name": "UI Extensions/Particles/Additive (Soft)",
+    "file": "4fb83320b2639487b92d00c82b8b911c",
+    "path_id": 1
+  },
+  {
+    "name": "UI Extensions/Particles/Additive (Soft)",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2640
+  },
+  {
+    "name": "UI Extensions/Particles/Alpha Blended",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2654
+  },
+  {
+    "name": "UI Extensions/Particles/Alpha Blended Premultiply",
+    "file": "0596a6838d78f624397b642817cf20bc",
+    "path_id": 1
+  },
+  {
+    "name": "UI Extensions/Particles/Blend",
+    "file": "98fed5ba500a9a04a80325266b9911bb",
+    "path_id": 1
+  },
+  {
+    "name": "UI Extensions/Particles/Multiply",
+    "file": "320f6bb7bde369b4a85c9d89a9ba5268",
+    "path_id": 1
+  },
+  {
+    "name": "UI Extensions/Particles/Multiply (Double)",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2635
+  },
+  {
+    "name": "UI Extensions/Particles/VertexLit Blended",
+    "file": "65bbb789ada58ab44aaedbe09687f089",
+    "path_id": 1
+  },
+  {
+    "name": "UI Extensions/Particles/~Additive-Multiply",
+    "file": "088bbfd9222ee044cb4e4699336e9ff1",
+    "path_id": 1
+  },
+  {
+    "name": "UI Extensions/SoftMaskShader",
+    "file": "947afae4d36f1274ea2e4098262ceef6",
+    "path_id": 1
+  },
+  {
+    "name": "UI Extensions/UI Image Crop",
+    "file": "ccf5a0c8f87d3c547aff3daecb3164a4",
+    "path_id": 1
+  },
+  {
+    "name": "UI Extensions/UIAdditive",
+    "file": "20fb5fa09d4675a4e94314a228763c23",
+    "path_id": 1
+  },
+  {
+    "name": "UI Extensions/UILinearDodge",
+    "file": "c3c3af59790cf3749ba49fe1c838c94e",
+    "path_id": 1
+  },
+  {
+    "name": "UI Extensions/UIMultiply",
+    "file": "d287872ca8fd776418c28d332df585c3",
+    "path_id": 1
+  },
+  {
+    "name": "UI Extensions/UIScreen",
+    "file": "227ac21f7763c00489cc458e3938e326",
+    "path_id": 1
+  },
+  {
+    "name": "UI Extensions/UISoftAdditive",
+    "file": "fb2e16a3d1280334a9e05394e1890f09",
+    "path_id": 1
+  },
+  {
+    "name": "UI/Additive",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2656
+  },
+  {
+    "name": "UI/CircleOverlay",
+    "file": "sharedassets2.assets.split0",
+    "path_id": 200
+  },
+  {
+    "name": "UI/Default-Scrolling",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2644
+  },
+  {
+    "name": "UI/Grayscale",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2643
+  },
+  {
+    "name": "UI/GrayscaleBlueTint",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2637
+  },
+  {
+    "name": "UI/Particles/Hidden",
+    "file": "cf73a0a4b5ea8994f916cd18a97c564b",
+    "path_id": 1
+  },
+  {
+    "name": "UI/Procedural3DRing",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2638
+  },
+  {
+    "name": "Universal Render Pipeline/2D/Sprite-Unlit-Default",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2636
+  },
+  {
+    "name": "Universal Render Pipeline/Autodesk Interactive/AutodeskInteractive-Volx",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2627
+  },
+  {
+    "name": "Universal Render Pipeline/Lit",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2649
+  },
+  {
+    "name": "Universal Render Pipeline/Particles/Lit",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2652
+  },
+  {
+    "name": "Universal Render Pipeline/Particles/Simple Lit",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2646
+  },
+  {
+    "name": "Universal Render Pipeline/Particles/Unlit",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2634
+  },
+  {
+    "name": "Universal Render Pipeline/Simple Lit",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2648
+  },
+  {
+    "name": "Universal Render Pipeline/Unlit",
+    "file": "sharedassets0.assets.split0",
+    "path_id": 2642
+  },
+  {
+    "name": "WFX/Multiply Soft Tint",
+    "file": "c76f348c074c64a88995ad8be5fcff46",
+    "path_id": 1
+  }
+]
