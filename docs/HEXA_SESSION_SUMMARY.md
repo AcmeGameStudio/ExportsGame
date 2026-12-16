@@ -8,7 +8,7 @@
 
 ## 本地工程位置
 
-- 工作区：`/Users/jichong/Documents/decompiler/apkcombo`
+- 工作区：`$HOME/Documents/decompiler/apkcombo`
 - 关卡 JSON：`extracted_game_images/Hexa_Sort/LevelConfigJSON/`
 - 关卡索引：`extracted_game_images/Hexa_Sort/LevelConfigJSON/index.json`
 - 主分析文档：`docs/HEXA_LEVEL_EXPORT.md`
